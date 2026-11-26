@@ -1,0 +1,1001 @@
+ticket_id,ticket_text,category,priority
+TKT0001,Hello. Can I get information about available computer lab software? Thank you for your support.,IT & Technical Support,Low
+TKT0002,I need assistance. When will the next semester timetable be published? Kindly look into this matter.,Academics,Low
+TKT0003,Hello. Where can I find my previous semester fee receipts? Please let me know what to do.,Fees & Payments,Low
+TKT0004,Hi support team. Can you explain the available scholarship options? Thank you for your support.,Fees & Payments,Low
+TKT0005,Hi support team. How can I change my portal password? Kindly look into this matter.,IT & Technical Support,Low
+TKT0006,Good morning. I cannot download my assignment submission receipt. Thank you for your support.,Academics,Medium
+TKT0007,Good morning. When will the next semester timetable be published? Please resolve this issue.,Academics,Low
+TKT0008,I need assistance. My hostel room fan is not working. Please resolve this issue.,Hostel & Facilities,Medium
+TKT0009,Hi support team. I cannot access the exam portal and my exam is tomorrow. Please resolve this issue.,Academics,High
+TKT0010,I need assistance. My tuition fee payment failed and the deadline is tomorrow. Kindly look into this matter.,Fees & Payments,High
+TKT0011,Please help. When will the next semester timetable be published? Kindly look into this matter.,Academics,Low
+TKT0012,Good morning. I cannot log in to the university system before the submission deadline. Please let me know what to do.,IT & Technical Support,High
+TKT0013,Good morning. I cannot download my assignment submission receipt. Kindly look into this matter.,Academics,Medium
+TKT0014,Please help. When will the semester results be announced? Please resolve this issue.,Academics,Low
+TKT0015,Please help. I want information about the grading system. Thank you for your support.,Academics,Low
+TKT0016,Hello. The hostel entrance security system is not working. Thank you for your support.,Hostel & Facilities,High
+TKT0017,Please help. Can I get information about hostel room facilities? Please let me know what to do.,Hostel & Facilities,Low
+TKT0018,I need assistance. My university email account is not working. I would appreciate your assistance.,IT & Technical Support,Medium
+TKT0019,Please help. The campus Wi-Fi keeps disconnecting. Please resolve this issue.,IT & Technical Support,Medium
+TKT0020,I need assistance. I cannot access the exam portal and my exam is tomorrow. Kindly look into this matter.,Academics,High
+TKT0021,I need assistance. I want information about the refund policy. I would appreciate your assistance.,Fees & Payments,Low
+TKT0022,Good morning. I cannot download my fee receipt. Please resolve this issue.,Fees & Payments,Medium
+TKT0023,Hi support team. My fee payment status is still showing pending. Please let me know what to do.,Fees & Payments,Medium
+TKT0024,Hi support team. There is an electrical safety issue in my hostel room. Please let me know what to do.,Hostel & Facilities,High
+TKT0025,Hello. I would like to know the tuition fee structure. Please resolve this issue.,Fees & Payments,Low
+TKT0026,Hello. I cannot access the exam portal and my exam is tomorrow. Thank you for your support.,Academics,High
+TKT0027,I need assistance. My attendance percentage is not updated. I would appreciate your assistance.,Academics,Medium
+TKT0028,Please help. The campus network is down and our online examination starts shortly. Kindly look into this matter.,IT & Technical Support,High
+TKT0029,I need assistance. When will the next semester timetable be published? I would appreciate your assistance.,Academics,Low
+TKT0030,Hello. I want information about the grading system. Thank you for your support.,Academics,Low
+TKT0031,Good morning. What are the hostel admission procedures? Please let me know what to do.,Hostel & Facilities,Low
+TKT0032,Please help. I was charged twice for the same semester. I would appreciate your assistance.,Fees & Payments,High
+TKT0033,I need assistance. The water tap in my room is leaking. I would appreciate your assistance.,Hostel & Facilities,Medium
+TKT0034,Hi support team. The bathroom needs urgent cleaning. Kindly look into this matter.,Hostel & Facilities,Medium
+TKT0035,Hi support team. I cannot download my assignment submission receipt. Thank you for your support.,Academics,Medium
+TKT0036,Please help. I want information about the grading system. Please resolve this issue.,Academics,Low
+TKT0037,Hello. The student portal displays an unexpected error. Kindly look into this matter.,IT & Technical Support,Medium
+TKT0038,Hi support team. I want to know how to connect to campus Wi-Fi. I would appreciate your assistance.,IT & Technical Support,Low
+TKT0039,Hello. Can I get information about hostel room facilities? Please resolve this issue.,Hostel & Facilities,Low
+TKT0040,Hi support team. Where can I find the examination syllabus? Thank you for your support.,Academics,Low
+TKT0041,Hello. My university email account is not working. I would appreciate your assistance.,IT & Technical Support,Medium
+TKT0042,Hi support team. The student portal displays an unexpected error. Thank you for your support.,IT & Technical Support,Medium
+TKT0043,Please help. I cannot access the exam portal and my exam is tomorrow. I would appreciate your assistance.,Academics,High
+TKT0044,Hello. My university email account is not working. Please resolve this issue.,IT & Technical Support,Medium
+TKT0045,Hi support team. My examination registration failed before the deadline. Please resolve this issue.,Academics,High
+TKT0046,Good morning. My result is incorrect and the correction deadline is today. Kindly look into this matter.,Academics,High
+TKT0047,Please help. What are the hostel visiting hours? I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0048,Hi support team. The campus network is down and our online examination starts shortly. Kindly look into this matter.,IT & Technical Support,High
+TKT0049,Please help. I need help updating my payment details. Kindly look into this matter.,Fees & Payments,Medium
+TKT0050,Hello. My class timetable has conflicting lecture timings. Please resolve this issue.,Academics,Medium
+TKT0051,Hi support team. There is no drinking water in our hostel building. Thank you for your support.,Hostel & Facilities,High
+TKT0052,Please help. My hostel room fan is not working. Thank you for your support.,Hostel & Facilities,Medium
+TKT0053,Hello. My tuition fee payment failed and the deadline is tomorrow. Kindly look into this matter.,Fees & Payments,High
+TKT0054,Please help. The water tap in my room is leaking. I would appreciate your assistance.,Hostel & Facilities,Medium
+TKT0055,Hi support team. I cannot download my assignment submission receipt. I would appreciate your assistance.,Academics,Medium
+TKT0056,Please help. I cannot download my assignment submission receipt. I would appreciate your assistance.,Academics,Medium
+TKT0057,Please help. There is no drinking water in our hostel building. Please resolve this issue.,Hostel & Facilities,High
+TKT0058,Good morning. My result is incorrect and the correction deadline is today. Please resolve this issue.,Academics,High
+TKT0059,Please help. My university email account is not working. Please let me know what to do.,IT & Technical Support,Medium
+TKT0060,Please help. The student portal displays an unexpected error. Please resolve this issue.,IT & Technical Support,Medium
+TKT0061,Please help. Can you explain the available scholarship options? I would appreciate your assistance.,Fees & Payments,Low
+TKT0062,Good morning. Where can I find the examination syllabus? Please resolve this issue.,Academics,Low
+TKT0063,Hi support team. My hostel room fan is not working. Thank you for your support.,Hostel & Facilities,Medium
+TKT0064,Hi support team. I want information about the refund policy. Please let me know what to do.,Fees & Payments,Low
+TKT0065,Hello. Can you explain the available scholarship options? Please resolve this issue.,Fees & Payments,Low
+TKT0066,Hi support team. There is no drinking water in our hostel building. Please let me know what to do.,Hostel & Facilities,High
+TKT0067,Hello. My examination registration failed before the deadline. I would appreciate your assistance.,Academics,High
+TKT0068,Hi support team. Where can I find the examination syllabus? I would appreciate your assistance.,Academics,Low
+TKT0069,Good morning. There is no drinking water in our hostel building. Please resolve this issue.,Hostel & Facilities,High
+TKT0070,Good morning. My tuition fee payment failed and the deadline is tomorrow. Please resolve this issue.,Fees & Payments,High
+TKT0071,Good morning. I want information about the refund policy. Thank you for your support.,Fees & Payments,Low
+TKT0072,I need assistance. My class timetable has conflicting lecture timings. Thank you for your support.,Academics,Medium
+TKT0073,Please help. My university email account is not working. Thank you for your support.,IT & Technical Support,Medium
+TKT0074,Hello. The water tap in my room is leaking. Please let me know what to do.,Hostel & Facilities,Medium
+TKT0075,I need assistance. I want information about the grading system. Please let me know what to do.,Academics,Low
+TKT0076,Good morning. The student portal displays an unexpected error. Please resolve this issue.,IT & Technical Support,Medium
+TKT0077,Please help. I cannot download my fee receipt. I would appreciate your assistance.,Fees & Payments,Medium
+TKT0078,Hi support team. I was charged twice for the same semester. Kindly look into this matter.,Fees & Payments,High
+TKT0079,Hello. I want information about the grading system. Kindly look into this matter.,Academics,Low
+TKT0080,I need assistance. My university email account is not working. Thank you for your support.,IT & Technical Support,Medium
+TKT0081,Please help. My tuition fee payment failed and the deadline is tomorrow. Thank you for your support.,Fees & Payments,High
+TKT0082,I need assistance. What are the hostel admission procedures? Thank you for your support.,Hostel & Facilities,Low
+TKT0083,Hello. The hostel entrance security system is not working. I would appreciate your assistance.,Hostel & Facilities,High
+TKT0084,Hello. What are the hostel visiting hours? Please let me know what to do.,Hostel & Facilities,Low
+TKT0085,Good morning. What are the hostel visiting hours? Kindly look into this matter.,Hostel & Facilities,Low
+TKT0086,Good morning. My university email account is not working. Thank you for your support.,IT & Technical Support,Medium
+TKT0087,I need assistance. How can I change my portal password? I would appreciate your assistance.,IT & Technical Support,Low
+TKT0088,I need assistance. I cannot log in to the university system before the submission deadline. Please let me know what to do.,IT & Technical Support,High
+TKT0089,Good morning. I want information about the refund policy. Kindly look into this matter.,Fees & Payments,Low
+TKT0090,Good morning. The student portal displays an unexpected error. Thank you for your support.,IT & Technical Support,Medium
+TKT0091,I need assistance. I would like to know the hostel fee structure. I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0092,I need assistance. My university email account is not working. Kindly look into this matter.,IT & Technical Support,Medium
+TKT0093,Good morning. What are the hostel visiting hours? I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0094,Good morning. What are the hostel visiting hours? Please resolve this issue.,Hostel & Facilities,Low
+TKT0095,I need assistance. My examination registration failed before the deadline. Thank you for your support.,Academics,High
+TKT0096,Good morning. I would like to know the tuition fee structure. Thank you for your support.,Fees & Payments,Low
+TKT0097,Hello. My fee payment status is still showing pending. Kindly look into this matter.,Fees & Payments,Medium
+TKT0098,Good morning. I cannot log in to the university system before the submission deadline. Kindly look into this matter.,IT & Technical Support,High
+TKT0099,Please help. Where can I find the examination syllabus? Kindly look into this matter.,Academics,Low
+TKT0100,I need assistance. My university email account is not working. Please resolve this issue.,IT & Technical Support,Medium
+TKT0101,I need assistance. I cannot download my assignment submission receipt. Kindly look into this matter.,Academics,Medium
+TKT0102,Please help. My tuition fee payment failed and the deadline is tomorrow. Please resolve this issue.,Fees & Payments,High
+TKT0103,I need assistance. I cannot access the exam portal and my exam is tomorrow. I would appreciate your assistance.,Academics,High
+TKT0104,Good morning. Where can I find instructions for using the student portal? Kindly look into this matter.,IT & Technical Support,Low
+TKT0105,Hi support team. My tuition fee payment failed and the deadline is tomorrow. Please resolve this issue.,Fees & Payments,High
+TKT0106,Please help. I cannot download my fee receipt. Kindly look into this matter.,Fees & Payments,Medium
+TKT0107,I need assistance. My fee payment status is still showing pending. Please resolve this issue.,Fees & Payments,Medium
+TKT0108,Good morning. I need help updating my payment details. I would appreciate your assistance.,Fees & Payments,Medium
+TKT0109,I need assistance. I would like to know the tuition fee structure. Please let me know what to do.,Fees & Payments,Low
+TKT0110,Hi support team. When will the semester results be announced? Please let me know what to do.,Academics,Low
+TKT0111,Hello. The campus Wi-Fi keeps disconnecting. Please resolve this issue.,IT & Technical Support,Medium
+TKT0112,I need assistance. Where can I find instructions for using the student portal? Please let me know what to do.,IT & Technical Support,Low
+TKT0113,Good morning. My examination registration failed before the deadline. I would appreciate your assistance.,Academics,High
+TKT0114,Please help. My scholarship payment has not been credited before the deadline. Thank you for your support.,Fees & Payments,High
+TKT0115,I need assistance. I want information about the refund policy. Thank you for your support.,Fees & Payments,Low
+TKT0116,Hi support team. Can I get information about hostel room facilities? Please let me know what to do.,Hostel & Facilities,Low
+TKT0117,I need assistance. There is no drinking water in our hostel building. Kindly look into this matter.,Hostel & Facilities,High
+TKT0118,Please help. I cannot download my assignment submission receipt. Kindly look into this matter.,Academics,Medium
+TKT0119,Please help. Where can I find my previous semester fee receipts? I would appreciate your assistance.,Fees & Payments,Low
+TKT0120,Good morning. Can I get information about available computer lab software? Please resolve this issue.,IT & Technical Support,Low
+TKT0121,Hi support team. I cannot log in to the university system before the submission deadline. Kindly look into this matter.,IT & Technical Support,High
+TKT0122,Hello. My hostel room fan is not working. Kindly look into this matter.,Hostel & Facilities,Medium
+TKT0123,Please help. My examination registration failed before the deadline. Please resolve this issue.,Academics,High
+TKT0124,I need assistance. Where can I find my previous semester fee receipts? Please let me know what to do.,Fees & Payments,Low
+TKT0125,Hi support team. My hostel room fan is not working. Please let me know what to do.,Hostel & Facilities,Medium
+TKT0126,Please help. Where can I find the examination syllabus? Please resolve this issue.,Academics,Low
+TKT0127,Hi support team. I was charged twice for the same semester. Please let me know what to do.,Fees & Payments,High
+TKT0128,Hi support team. My attendance percentage is not updated. Thank you for your support.,Academics,Medium
+TKT0129,Hello. The student portal displays an unexpected error. Please resolve this issue.,IT & Technical Support,Medium
+TKT0130,Hi support team. I would like to know the hostel fee structure. Kindly look into this matter.,Hostel & Facilities,Low
+TKT0131,I need assistance. I cannot download my assignment submission receipt. I would appreciate your assistance.,Academics,Medium
+TKT0132,Hello. My scholarship payment has not been credited before the deadline. I would appreciate your assistance.,Fees & Payments,High
+TKT0133,Good morning. Can I get information about available computer lab software? Kindly look into this matter.,IT & Technical Support,Low
+TKT0134,Hi support team. My tuition fee payment failed and the deadline is tomorrow. I would appreciate your assistance.,Fees & Payments,High
+TKT0135,I need assistance. I would like to know the tuition fee structure. Kindly look into this matter.,Fees & Payments,Low
+TKT0136,Hello. My tuition fee payment failed and the deadline is tomorrow. Please let me know what to do.,Fees & Payments,High
+TKT0137,I need assistance. How can I change my portal password? Kindly look into this matter.,IT & Technical Support,Low
+TKT0138,Hi support team. I want information about the grading system. Thank you for your support.,Academics,Low
+TKT0139,Good morning. I need help updating my payment details. Kindly look into this matter.,Fees & Payments,Medium
+TKT0140,Hello. I would like to know the hostel fee structure. Thank you for your support.,Hostel & Facilities,Low
+TKT0141,Good morning. There is no drinking water in our hostel building. I would appreciate your assistance.,Hostel & Facilities,High
+TKT0142,Hello. When will the semester results be announced? Thank you for your support.,Academics,Low
+TKT0143,I need assistance. The student portal displays an unexpected error. Thank you for your support.,IT & Technical Support,Medium
+TKT0144,Please help. Can I get information about available computer lab software? I would appreciate your assistance.,IT & Technical Support,Low
+TKT0145,Good morning. I cannot download my fee receipt. Please let me know what to do.,Fees & Payments,Medium
+TKT0146,I need assistance. I cannot log in to the university system before the submission deadline. Please resolve this issue.,IT & Technical Support,High
+TKT0147,Good morning. I would like to know the hostel fee structure. Please resolve this issue.,Hostel & Facilities,Low
+TKT0148,Please help. My tuition fee payment failed and the deadline is tomorrow. Please let me know what to do.,Fees & Payments,High
+TKT0149,Good morning. Where can I find my previous semester fee receipts? Thank you for your support.,Fees & Payments,Low
+TKT0150,Hi support team. I would like to know the tuition fee structure. Thank you for your support.,Fees & Payments,Low
+TKT0151,Hello. My attendance percentage is not updated. Please let me know what to do.,Academics,Medium
+TKT0152,Hello. I cannot log in to the university system before the submission deadline. Thank you for your support.,IT & Technical Support,High
+TKT0153,Hi support team. I cannot access the exam portal and my exam is tomorrow. Kindly look into this matter.,Academics,High
+TKT0154,Hi support team. The water tap in my room is leaking. Please let me know what to do.,Hostel & Facilities,Medium
+TKT0155,Please help. I want information about the grading system. Please let me know what to do.,Academics,Low
+TKT0156,Hello. The campus network is down and our online examination starts shortly. Kindly look into this matter.,IT & Technical Support,High
+TKT0157,Please help. I cannot download my assignment submission receipt. Thank you for your support.,Academics,Medium
+TKT0158,Hi support team. I cannot log in to the university system before the submission deadline. I would appreciate your assistance.,IT & Technical Support,High
+TKT0159,Good morning. The student portal is completely inaccessible before my exam. Thank you for your support.,IT & Technical Support,High
+TKT0160,Hi support team. Where can I find the examination syllabus? Please resolve this issue.,Academics,Low
+TKT0161,Please help. My class timetable has conflicting lecture timings. Thank you for your support.,Academics,Medium
+TKT0162,Good morning. I want information about the grading system. I would appreciate your assistance.,Academics,Low
+TKT0163,Hello. Where can I find the examination syllabus? I would appreciate your assistance.,Academics,Low
+TKT0164,I need assistance. There is no drinking water in our hostel building. I would appreciate your assistance.,Hostel & Facilities,High
+TKT0165,Good morning. My attendance percentage is not updated. Please resolve this issue.,Academics,Medium
+TKT0166,Good morning. I cannot download my assignment submission receipt. Please resolve this issue.,Academics,Medium
+TKT0167,Hello. My fee payment status is still showing pending. I would appreciate your assistance.,Fees & Payments,Medium
+TKT0168,Please help. My scholarship payment has not been credited before the deadline. I would appreciate your assistance.,Fees & Payments,High
+TKT0169,Hi support team. Can you explain the available scholarship options? Please resolve this issue.,Fees & Payments,Low
+TKT0170,Hi support team. Where can I find instructions for using the student portal? Please resolve this issue.,IT & Technical Support,Low
+TKT0171,Hi support team. My result is incorrect and the correction deadline is today. Please let me know what to do.,Academics,High
+TKT0172,Please help. The bathroom needs urgent cleaning. Kindly look into this matter.,Hostel & Facilities,Medium
+TKT0173,Hi support team. I need help updating my payment details. Please let me know what to do.,Fees & Payments,Medium
+TKT0174,Good morning. My result is incorrect and the correction deadline is today. Thank you for your support.,Academics,High
+TKT0175,Hello. I need help updating my payment details. Kindly look into this matter.,Fees & Payments,Medium
+TKT0176,Good morning. I cannot log in to the university system before the submission deadline. Thank you for your support.,IT & Technical Support,High
+TKT0177,Please help. My fee payment status is still showing pending. Thank you for your support.,Fees & Payments,Medium
+TKT0178,Please help. My result is incorrect and the correction deadline is today. Please resolve this issue.,Academics,High
+TKT0179,I need assistance. My tuition fee payment failed and the deadline is tomorrow. I would appreciate your assistance.,Fees & Payments,High
+TKT0180,Please help. Where can I find instructions for using the student portal? Please resolve this issue.,IT & Technical Support,Low
+TKT0181,I need assistance. The water tap in my room is leaking. Please let me know what to do.,Hostel & Facilities,Medium
+TKT0182,Good morning. The campus network is down and our online examination starts shortly. Please resolve this issue.,IT & Technical Support,High
+TKT0183,Hello. The campus Wi-Fi keeps disconnecting. Please let me know what to do.,IT & Technical Support,Medium
+TKT0184,Hello. Can I get information about hostel room facilities? Please let me know what to do.,Hostel & Facilities,Low
+TKT0185,I need assistance. My fee payment status is still showing pending. Please let me know what to do.,Fees & Payments,Medium
+TKT0186,Good morning. Can I get information about hostel room facilities? Thank you for your support.,Hostel & Facilities,Low
+TKT0187,Please help. What are the hostel visiting hours? Thank you for your support.,Hostel & Facilities,Low
+TKT0188,Hi support team. The campus network is down and our online examination starts shortly. Please resolve this issue.,IT & Technical Support,High
+TKT0189,Hello. I want information about the refund policy. Please resolve this issue.,Fees & Payments,Low
+TKT0190,Hi support team. Where can I find instructions for using the student portal? Please let me know what to do.,IT & Technical Support,Low
+TKT0191,Hello. My result is incorrect and the correction deadline is today. Thank you for your support.,Academics,High
+TKT0192,Please help. The bathroom needs urgent cleaning. I would appreciate your assistance.,Hostel & Facilities,Medium
+TKT0193,Hello. The student portal is completely inaccessible before my exam. I would appreciate your assistance.,IT & Technical Support,High
+TKT0194,Hi support team. I cannot download my fee receipt. Thank you for your support.,Fees & Payments,Medium
+TKT0195,Please help. The hostel entrance security system is not working. Thank you for your support.,Hostel & Facilities,High
+TKT0196,Hello. I cannot download my assignment submission receipt. Thank you for your support.,Academics,Medium
+TKT0197,Hello. When will the semester results be announced? Kindly look into this matter.,Academics,Low
+TKT0198,Please help. Where can I find the examination syllabus? I would appreciate your assistance.,Academics,Low
+TKT0199,I need assistance. I need help updating my payment details. I would appreciate your assistance.,Fees & Payments,Medium
+TKT0200,Please help. My scholarship payment has not been credited before the deadline. Please let me know what to do.,Fees & Payments,High
+TKT0201,Hello. My fee payment status is still showing pending. Please let me know what to do.,Fees & Payments,Medium
+TKT0202,Hello. What are the hostel admission procedures? Kindly look into this matter.,Hostel & Facilities,Low
+TKT0203,Good morning. Can you explain the available scholarship options? Please resolve this issue.,Fees & Payments,Low
+TKT0204,Good morning. I cannot access the exam portal and my exam is tomorrow. I would appreciate your assistance.,Academics,High
+TKT0205,I need assistance. How can I change my portal password? Please let me know what to do.,IT & Technical Support,Low
+TKT0206,Please help. Can I get information about available computer lab software? Please resolve this issue.,IT & Technical Support,Low
+TKT0207,I need assistance. My class timetable has conflicting lecture timings. Kindly look into this matter.,Academics,Medium
+TKT0208,Good morning. My scholarship payment has not been credited before the deadline. Please let me know what to do.,Fees & Payments,High
+TKT0209,Please help. I cannot log in to the university system before the submission deadline. Please resolve this issue.,IT & Technical Support,High
+TKT0210,Good morning. My examination registration failed before the deadline. Please let me know what to do.,Academics,High
+TKT0211,Hello. I want to know how to connect to campus Wi-Fi. Please resolve this issue.,IT & Technical Support,Low
+TKT0212,Hi support team. My fee payment status is still showing pending. I would appreciate your assistance.,Fees & Payments,Medium
+TKT0213,Good morning. My tuition fee payment failed and the deadline is tomorrow. Thank you for your support.,Fees & Payments,High
+TKT0214,Good morning. Where can I find the examination syllabus? Thank you for your support.,Academics,Low
+TKT0215,Please help. The student portal is completely inaccessible before my exam. Please resolve this issue.,IT & Technical Support,High
+TKT0216,Please help. I was charged twice for the same semester. Thank you for your support.,Fees & Payments,High
+TKT0217,Please help. My class timetable has conflicting lecture timings. Please let me know what to do.,Academics,Medium
+TKT0218,Hi support team. When will the semester results be announced? Please resolve this issue.,Academics,Low
+TKT0219,Hi support team. The campus Wi-Fi keeps disconnecting. Please resolve this issue.,IT & Technical Support,Medium
+TKT0220,I need assistance. Can you explain the available scholarship options? Please resolve this issue.,Fees & Payments,Low
+TKT0221,Hi support team. The campus Wi-Fi keeps disconnecting. Kindly look into this matter.,IT & Technical Support,Medium
+TKT0222,Please help. My attendance percentage is not updated. Please let me know what to do.,Academics,Medium
+TKT0223,I need assistance. The student portal is completely inaccessible before my exam. Kindly look into this matter.,IT & Technical Support,High
+TKT0224,Hi support team. Where can I find my previous semester fee receipts? Please let me know what to do.,Fees & Payments,Low
+TKT0225,Good morning. The student portal displays an unexpected error. Kindly look into this matter.,IT & Technical Support,Medium
+TKT0226,Hi support team. Can I get information about hostel room facilities? Please resolve this issue.,Hostel & Facilities,Low
+TKT0227,I need assistance. There is no drinking water in our hostel building. Please resolve this issue.,Hostel & Facilities,High
+TKT0228,Hello. What are the hostel visiting hours? Please resolve this issue.,Hostel & Facilities,Low
+TKT0229,Good morning. The water tap in my room is leaking. I would appreciate your assistance.,Hostel & Facilities,Medium
+TKT0230,Hi support team. There is no drinking water in our hostel building. Kindly look into this matter.,Hostel & Facilities,High
+TKT0231,Please help. The student portal is completely inaccessible before my exam. Please let me know what to do.,IT & Technical Support,High
+TKT0232,Hello. I would like to know the tuition fee structure. I would appreciate your assistance.,Fees & Payments,Low
+TKT0233,Good morning. I would like to know the hostel fee structure. I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0234,Good morning. My hostel room fan is not working. Thank you for your support.,Hostel & Facilities,Medium
+TKT0235,I need assistance. The student portal is completely inaccessible before my exam. Please let me know what to do.,IT & Technical Support,High
+TKT0236,Hi support team. When will the semester results be announced? Thank you for your support.,Academics,Low
+TKT0237,Hello. When will the next semester timetable be published? Kindly look into this matter.,Academics,Low
+TKT0238,Hello. Where can I find instructions for using the student portal? Please let me know what to do.,IT & Technical Support,Low
+TKT0239,Please help. My examination registration failed before the deadline. Thank you for your support.,Academics,High
+TKT0240,Hello. My examination registration failed before the deadline. Kindly look into this matter.,Academics,High
+TKT0241,Please help. I want information about the grading system. Kindly look into this matter.,Academics,Low
+TKT0242,Please help. I want information about the refund policy. Thank you for your support.,Fees & Payments,Low
+TKT0243,Good morning. The student portal displays an unexpected error. Please let me know what to do.,IT & Technical Support,Medium
+TKT0244,Good morning. I cannot download my assignment submission receipt. I would appreciate your assistance.,Academics,Medium
+TKT0245,I need assistance. There is an electrical safety issue in my hostel room. Please resolve this issue.,Hostel & Facilities,High
+TKT0246,Hello. The campus network is down and our online examination starts shortly. Please let me know what to do.,IT & Technical Support,High
+TKT0247,Good morning. Where can I find instructions for using the student portal? I would appreciate your assistance.,IT & Technical Support,Low
+TKT0248,Please help. The water tap in my room is leaking. Kindly look into this matter.,Hostel & Facilities,Medium
+TKT0249,Hello. I was charged twice for the same semester. I would appreciate your assistance.,Fees & Payments,High
+TKT0250,Hi support team. My class timetable has conflicting lecture timings. Please resolve this issue.,Academics,Medium
+TKT0251,Hi support team. My result is incorrect and the correction deadline is today. Kindly look into this matter.,Academics,High
+TKT0252,Hello. There is no drinking water in our hostel building. Please resolve this issue.,Hostel & Facilities,High
+TKT0253,I need assistance. What are the hostel admission procedures? Please let me know what to do.,Hostel & Facilities,Low
+TKT0254,I need assistance. My class timetable has conflicting lecture timings. I would appreciate your assistance.,Academics,Medium
+TKT0255,I need assistance. My hostel room fan is not working. Please let me know what to do.,Hostel & Facilities,Medium
+TKT0256,Please help. I would like to know the hostel fee structure. Please let me know what to do.,Hostel & Facilities,Low
+TKT0257,Hello. I cannot access the exam portal and my exam is tomorrow. Please resolve this issue.,Academics,High
+TKT0258,Good morning. My class timetable has conflicting lecture timings. I would appreciate your assistance.,Academics,Medium
+TKT0259,Good morning. My university email account is not working. I would appreciate your assistance.,IT & Technical Support,Medium
+TKT0260,Hello. My university email account is not working. Please let me know what to do.,IT & Technical Support,Medium
+TKT0261,Hi support team. The hostel entrance security system is not working. I would appreciate your assistance.,Hostel & Facilities,High
+TKT0262,Good morning. I want information about the refund policy. Please let me know what to do.,Fees & Payments,Low
+TKT0263,Hi support team. My hostel room fan is not working. I would appreciate your assistance.,Hostel & Facilities,Medium
+TKT0264,I need assistance. The student portal displays an unexpected error. I would appreciate your assistance.,IT & Technical Support,Medium
+TKT0265,Please help. My examination registration failed before the deadline. Kindly look into this matter.,Academics,High
+TKT0266,Hello. There is no drinking water in our hostel building. Please let me know what to do.,Hostel & Facilities,High
+TKT0267,I need assistance. I want to know how to connect to campus Wi-Fi. Kindly look into this matter.,IT & Technical Support,Low
+TKT0268,I need assistance. My examination registration failed before the deadline. Kindly look into this matter.,Academics,High
+TKT0269,Hello. Where can I find the examination syllabus? Please resolve this issue.,Academics,Low
+TKT0270,Hi support team. I want information about the refund policy. I would appreciate your assistance.,Fees & Payments,Low
+TKT0271,Good morning. When will the next semester timetable be published? Kindly look into this matter.,Academics,Low
+TKT0272,Please help. How can I change my portal password? Please resolve this issue.,IT & Technical Support,Low
+TKT0273,Good morning. The student portal is completely inaccessible before my exam. I would appreciate your assistance.,IT & Technical Support,High
+TKT0274,Good morning. The hostel entrance security system is not working. Thank you for your support.,Hostel & Facilities,High
+TKT0275,I need assistance. I want to know how to connect to campus Wi-Fi. Please resolve this issue.,IT & Technical Support,Low
+TKT0276,Please help. The bathroom needs urgent cleaning. Please resolve this issue.,Hostel & Facilities,Medium
+TKT0277,Please help. My university email account is not working. Kindly look into this matter.,IT & Technical Support,Medium
+TKT0278,I need assistance. There is an electrical safety issue in my hostel room. I would appreciate your assistance.,Hostel & Facilities,High
+TKT0279,Hi support team. Can you explain the available scholarship options? I would appreciate your assistance.,Fees & Payments,Low
+TKT0280,Please help. I was charged twice for the same semester. Kindly look into this matter.,Fees & Payments,High
+TKT0281,Hi support team. Can I get information about available computer lab software? Thank you for your support.,IT & Technical Support,Low
+TKT0282,Good morning. Can I get information about hostel room facilities? Please resolve this issue.,Hostel & Facilities,Low
+TKT0283,Hello. I would like to know the tuition fee structure. Kindly look into this matter.,Fees & Payments,Low
+TKT0284,I need assistance. Can I get information about available computer lab software? I would appreciate your assistance.,IT & Technical Support,Low
+TKT0285,Hello. When will the next semester timetable be published? Please let me know what to do.,Academics,Low
+TKT0286,Please help. I want information about the refund policy. Please resolve this issue.,Fees & Payments,Low
+TKT0287,Hello. Can you explain the available scholarship options? Kindly look into this matter.,Fees & Payments,Low
+TKT0288,I need assistance. Can I get information about available computer lab software? Kindly look into this matter.,IT & Technical Support,Low
+TKT0289,Good morning. Can you explain the available scholarship options? Thank you for your support.,Fees & Payments,Low
+TKT0290,Good morning. Can you explain the available scholarship options? Please let me know what to do.,Fees & Payments,Low
+TKT0291,Hi support team. I cannot download my fee receipt. Please let me know what to do.,Fees & Payments,Medium
+TKT0292,Good morning. I cannot access the exam portal and my exam is tomorrow. Please resolve this issue.,Academics,High
+TKT0293,Hi support team. The campus Wi-Fi keeps disconnecting. I would appreciate your assistance.,IT & Technical Support,Medium
+TKT0294,Good morning. The bathroom needs urgent cleaning. Kindly look into this matter.,Hostel & Facilities,Medium
+TKT0295,Hello. There is an electrical safety issue in my hostel room. Thank you for your support.,Hostel & Facilities,High
+TKT0296,Good morning. I want to know how to connect to campus Wi-Fi. Kindly look into this matter.,IT & Technical Support,Low
+TKT0297,I need assistance. My tuition fee payment failed and the deadline is tomorrow. Please let me know what to do.,Fees & Payments,High
+TKT0298,Hello. The student portal is completely inaccessible before my exam. Please let me know what to do.,IT & Technical Support,High
+TKT0299,Hi support team. I cannot access the exam portal and my exam is tomorrow. Please let me know what to do.,Academics,High
+TKT0300,I need assistance. When will the semester results be announced? Kindly look into this matter.,Academics,Low
+TKT0301,Hello. Can you explain the available scholarship options? I would appreciate your assistance.,Fees & Payments,Low
+TKT0302,I need assistance. When will the next semester timetable be published? Please let me know what to do.,Academics,Low
+TKT0303,Please help. What are the hostel visiting hours? Please let me know what to do.,Hostel & Facilities,Low
+TKT0304,Hi support team. There is an electrical safety issue in my hostel room. Kindly look into this matter.,Hostel & Facilities,High
+TKT0305,Hi support team. What are the hostel visiting hours? Thank you for your support.,Hostel & Facilities,Low
+TKT0306,Good morning. The water tap in my room is leaking. Kindly look into this matter.,Hostel & Facilities,Medium
+TKT0307,Hi support team. The student portal displays an unexpected error. I would appreciate your assistance.,IT & Technical Support,Medium
+TKT0308,Please help. I would like to know the tuition fee structure. Kindly look into this matter.,Fees & Payments,Low
+TKT0309,I need assistance. I cannot download my fee receipt. Kindly look into this matter.,Fees & Payments,Medium
+TKT0310,Hello. My examination registration failed before the deadline. Please let me know what to do.,Academics,High
+TKT0311,Hi support team. Where can I find my previous semester fee receipts? I would appreciate your assistance.,Fees & Payments,Low
+TKT0312,Good morning. When will the next semester timetable be published? Thank you for your support.,Academics,Low
+TKT0313,I need assistance. The campus Wi-Fi keeps disconnecting. Please resolve this issue.,IT & Technical Support,Medium
+TKT0314,Hi support team. My examination registration failed before the deadline. Kindly look into this matter.,Academics,High
+TKT0315,Please help. My attendance percentage is not updated. Kindly look into this matter.,Academics,Medium
+TKT0316,Good morning. Can you explain the available scholarship options? Kindly look into this matter.,Fees & Payments,Low
+TKT0317,Good morning. I would like to know the hostel fee structure. Kindly look into this matter.,Hostel & Facilities,Low
+TKT0318,Please help. My result is incorrect and the correction deadline is today. Kindly look into this matter.,Academics,High
+TKT0319,Hello. My result is incorrect and the correction deadline is today. Please let me know what to do.,Academics,High
+TKT0320,Good morning. When will the semester results be announced? Thank you for your support.,Academics,Low
+TKT0321,Please help. My class timetable has conflicting lecture timings. Kindly look into this matter.,Academics,Medium
+TKT0322,Hello. The hostel entrance security system is not working. Kindly look into this matter.,Hostel & Facilities,High
+TKT0323,Hi support team. Can you explain the available scholarship options? Kindly look into this matter.,Fees & Payments,Low
+TKT0324,Hi support team. The campus network is down and our online examination starts shortly. Thank you for your support.,IT & Technical Support,High
+TKT0325,Hi support team. My tuition fee payment failed and the deadline is tomorrow. Kindly look into this matter.,Fees & Payments,High
+TKT0326,Please help. I would like to know the hostel fee structure. Please resolve this issue.,Hostel & Facilities,Low
+TKT0327,Good morning. Where can I find my previous semester fee receipts? Please resolve this issue.,Fees & Payments,Low
+TKT0328,Please help. I want to know how to connect to campus Wi-Fi. Kindly look into this matter.,IT & Technical Support,Low
+TKT0329,Hi support team. What are the hostel admission procedures? Kindly look into this matter.,Hostel & Facilities,Low
+TKT0330,Please help. I cannot access the exam portal and my exam is tomorrow. Please resolve this issue.,Academics,High
+TKT0331,Hello. Can you explain the available scholarship options? Thank you for your support.,Fees & Payments,Low
+TKT0332,Hi support team. Where can I find the examination syllabus? Kindly look into this matter.,Academics,Low
+TKT0333,Please help. Can I get information about available computer lab software? Thank you for your support.,IT & Technical Support,Low
+TKT0334,I need assistance. There is no drinking water in our hostel building. Please let me know what to do.,Hostel & Facilities,High
+TKT0335,Please help. What are the hostel admission procedures? I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0336,I need assistance. My result is incorrect and the correction deadline is today. I would appreciate your assistance.,Academics,High
+TKT0337,Hello. The campus Wi-Fi keeps disconnecting. Thank you for your support.,IT & Technical Support,Medium
+TKT0338,Good morning. The hostel entrance security system is not working. Kindly look into this matter.,Hostel & Facilities,High
+TKT0339,Good morning. There is an electrical safety issue in my hostel room. Kindly look into this matter.,Hostel & Facilities,High
+TKT0340,I need assistance. Where can I find my previous semester fee receipts? I would appreciate your assistance.,Fees & Payments,Low
+TKT0341,Hi support team. Can I get information about available computer lab software? Please let me know what to do.,IT & Technical Support,Low
+TKT0342,Good morning. The water tap in my room is leaking. Please let me know what to do.,Hostel & Facilities,Medium
+TKT0343,I need assistance. Where can I find the examination syllabus? Kindly look into this matter.,Academics,Low
+TKT0344,I need assistance. I would like to know the tuition fee structure. Please resolve this issue.,Fees & Payments,Low
+TKT0345,I need assistance. I cannot log in to the university system before the submission deadline. I would appreciate your assistance.,IT & Technical Support,High
+TKT0346,Hi support team. What are the hostel visiting hours? I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0347,Please help. My university email account is not working. Please resolve this issue.,IT & Technical Support,Medium
+TKT0348,Good morning. What are the hostel admission procedures? I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0349,Please help. I cannot log in to the university system before the submission deadline. Kindly look into this matter.,IT & Technical Support,High
+TKT0350,Hello. My examination registration failed before the deadline. Thank you for your support.,Academics,High
+TKT0351,I need assistance. My examination registration failed before the deadline. Please let me know what to do.,Academics,High
+TKT0352,Good morning. The hostel entrance security system is not working. Please let me know what to do.,Hostel & Facilities,High
+TKT0353,Please help. I cannot access the exam portal and my exam is tomorrow. Please let me know what to do.,Academics,High
+TKT0354,Please help. My result is incorrect and the correction deadline is today. I would appreciate your assistance.,Academics,High
+TKT0355,Good morning. I cannot download my fee receipt. Kindly look into this matter.,Fees & Payments,Medium
+TKT0356,Hello. Where can I find instructions for using the student portal? I would appreciate your assistance.,IT & Technical Support,Low
+TKT0357,Hello. My hostel room fan is not working. Please resolve this issue.,Hostel & Facilities,Medium
+TKT0358,Hi support team. I cannot download my fee receipt. Please resolve this issue.,Fees & Payments,Medium
+TKT0359,Good morning. My university email account is not working. Please let me know what to do.,IT & Technical Support,Medium
+TKT0360,Hello. I cannot download my fee receipt. Please resolve this issue.,Fees & Payments,Medium
+TKT0361,Hello. I want to know how to connect to campus Wi-Fi. Thank you for your support.,IT & Technical Support,Low
+TKT0362,I need assistance. I need help updating my payment details. Kindly look into this matter.,Fees & Payments,Medium
+TKT0363,Good morning. My scholarship payment has not been credited before the deadline. Please resolve this issue.,Fees & Payments,High
+TKT0364,Hello. I cannot log in to the university system before the submission deadline. Please let me know what to do.,IT & Technical Support,High
+TKT0365,Good morning. My fee payment status is still showing pending. Kindly look into this matter.,Fees & Payments,Medium
+TKT0366,Hello. There is no drinking water in our hostel building. I would appreciate your assistance.,Hostel & Facilities,High
+TKT0367,Hi support team. My attendance percentage is not updated. Please let me know what to do.,Academics,Medium
+TKT0368,Hi support team. Can I get information about available computer lab software? Kindly look into this matter.,IT & Technical Support,Low
+TKT0369,Hi support team. I would like to know the hostel fee structure. Please let me know what to do.,Hostel & Facilities,Low
+TKT0370,Good morning. Where can I find instructions for using the student portal? Thank you for your support.,IT & Technical Support,Low
+TKT0371,Please help. I want to know how to connect to campus Wi-Fi. Thank you for your support.,IT & Technical Support,Low
+TKT0372,Good morning. When will the semester results be announced? I would appreciate your assistance.,Academics,Low
+TKT0373,I need assistance. My class timetable has conflicting lecture timings. Please let me know what to do.,Academics,Medium
+TKT0374,Hi support team. How can I change my portal password? Thank you for your support.,IT & Technical Support,Low
+TKT0375,Good morning. The bathroom needs urgent cleaning. Thank you for your support.,Hostel & Facilities,Medium
+TKT0376,Hi support team. When will the next semester timetable be published? Thank you for your support.,Academics,Low
+TKT0377,I need assistance. I cannot download my fee receipt. Thank you for your support.,Fees & Payments,Medium
+TKT0378,I need assistance. I would like to know the hostel fee structure. Kindly look into this matter.,Hostel & Facilities,Low
+TKT0379,Hi support team. My fee payment status is still showing pending. Please resolve this issue.,Fees & Payments,Medium
+TKT0380,I need assistance. I would like to know the tuition fee structure. I would appreciate your assistance.,Fees & Payments,Low
+TKT0381,I need assistance. I cannot log in to the university system before the submission deadline. Thank you for your support.,IT & Technical Support,High
+TKT0382,Hello. The water tap in my room is leaking. Please resolve this issue.,Hostel & Facilities,Medium
+TKT0383,I need assistance. There is an electrical safety issue in my hostel room. Thank you for your support.,Hostel & Facilities,High
+TKT0384,Please help. I want to know how to connect to campus Wi-Fi. Please let me know what to do.,IT & Technical Support,Low
+TKT0385,I need assistance. The student portal is completely inaccessible before my exam. Thank you for your support.,IT & Technical Support,High
+TKT0386,Hi support team. I want to know how to connect to campus Wi-Fi. Kindly look into this matter.,IT & Technical Support,Low
+TKT0387,Hello. The bathroom needs urgent cleaning. I would appreciate your assistance.,Hostel & Facilities,Medium
+TKT0388,Good morning. My fee payment status is still showing pending. Please resolve this issue.,Fees & Payments,Medium
+TKT0389,Hi support team. My scholarship payment has not been credited before the deadline. Kindly look into this matter.,Fees & Payments,High
+TKT0390,Hi support team. The hostel entrance security system is not working. Please let me know what to do.,Hostel & Facilities,High
+TKT0391,I need assistance. I was charged twice for the same semester. Thank you for your support.,Fees & Payments,High
+TKT0392,Please help. Can you explain the available scholarship options? Please resolve this issue.,Fees & Payments,Low
+TKT0393,Please help. Can I get information about hostel room facilities? Please resolve this issue.,Hostel & Facilities,Low
+TKT0394,Hi support team. When will the next semester timetable be published? Please resolve this issue.,Academics,Low
+TKT0395,Good morning. There is an electrical safety issue in my hostel room. Thank you for your support.,Hostel & Facilities,High
+TKT0396,Hi support team. I cannot log in to the university system before the submission deadline. Please resolve this issue.,IT & Technical Support,High
+TKT0397,Please help. When will the semester results be announced? Kindly look into this matter.,Academics,Low
+TKT0398,Please help. My tuition fee payment failed and the deadline is tomorrow. I would appreciate your assistance.,Fees & Payments,High
+TKT0399,Good morning. I want to know how to connect to campus Wi-Fi. I would appreciate your assistance.,IT & Technical Support,Low
+TKT0400,Hi support team. What are the hostel admission procedures? I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0401,I need assistance. The hostel entrance security system is not working. Please let me know what to do.,Hostel & Facilities,High
+TKT0402,I need assistance. I want information about the refund policy. Please resolve this issue.,Fees & Payments,Low
+TKT0403,Please help. My attendance percentage is not updated. I would appreciate your assistance.,Academics,Medium
+TKT0404,Hello. I cannot download my assignment submission receipt. I would appreciate your assistance.,Academics,Medium
+TKT0405,Please help. I want information about the refund policy. Please let me know what to do.,Fees & Payments,Low
+TKT0406,Hi support team. There is no drinking water in our hostel building. I would appreciate your assistance.,Hostel & Facilities,High
+TKT0407,Hello. I want information about the refund policy. Thank you for your support.,Fees & Payments,Low
+TKT0408,Good morning. I cannot log in to the university system before the submission deadline. I would appreciate your assistance.,IT & Technical Support,High
+TKT0409,Hi support team. I would like to know the tuition fee structure. Please let me know what to do.,Fees & Payments,Low
+TKT0410,Good morning. I was charged twice for the same semester. Kindly look into this matter.,Fees & Payments,High
+TKT0411,Good morning. There is an electrical safety issue in my hostel room. I would appreciate your assistance.,Hostel & Facilities,High
+TKT0412,Good morning. The hostel entrance security system is not working. I would appreciate your assistance.,Hostel & Facilities,High
+TKT0413,I need assistance. I want information about the refund policy. Kindly look into this matter.,Fees & Payments,Low
+TKT0414,Please help. The campus Wi-Fi keeps disconnecting. Thank you for your support.,IT & Technical Support,Medium
+TKT0415,Good morning. My university email account is not working. Kindly look into this matter.,IT & Technical Support,Medium
+TKT0416,Good morning. There is no drinking water in our hostel building. Thank you for your support.,Hostel & Facilities,High
+TKT0417,Hello. My hostel room fan is not working. I would appreciate your assistance.,Hostel & Facilities,Medium
+TKT0418,I need assistance. Can you explain the available scholarship options? Thank you for your support.,Fees & Payments,Low
+TKT0419,Hello. When will the next semester timetable be published? Please resolve this issue.,Academics,Low
+TKT0420,I need assistance. My attendance percentage is not updated. Thank you for your support.,Academics,Medium
+TKT0421,Hi support team. How can I change my portal password? Please resolve this issue.,IT & Technical Support,Low
+TKT0422,Hi support team. The water tap in my room is leaking. Thank you for your support.,Hostel & Facilities,Medium
+TKT0423,I need assistance. The student portal is completely inaccessible before my exam. Please resolve this issue.,IT & Technical Support,High
+TKT0424,Hi support team. My university email account is not working. Kindly look into this matter.,IT & Technical Support,Medium
+TKT0425,I need assistance. I cannot access the exam portal and my exam is tomorrow. Thank you for your support.,Academics,High
+TKT0426,I need assistance. There is an electrical safety issue in my hostel room. Please let me know what to do.,Hostel & Facilities,High
+TKT0427,Hi support team. My scholarship payment has not been credited before the deadline. Please resolve this issue.,Fees & Payments,High
+TKT0428,Hello. I cannot download my fee receipt. Please let me know what to do.,Fees & Payments,Medium
+TKT0429,Good morning. What are the hostel visiting hours? Please let me know what to do.,Hostel & Facilities,Low
+TKT0430,Hi support team. The student portal is completely inaccessible before my exam. Kindly look into this matter.,IT & Technical Support,High
+TKT0431,Good morning. I cannot access the exam portal and my exam is tomorrow. Thank you for your support.,Academics,High
+TKT0432,Hello. The bathroom needs urgent cleaning. Please resolve this issue.,Hostel & Facilities,Medium
+TKT0433,Hello. I cannot log in to the university system before the submission deadline. Kindly look into this matter.,IT & Technical Support,High
+TKT0434,I need assistance. I would like to know the tuition fee structure. Thank you for your support.,Fees & Payments,Low
+TKT0435,Good morning. The campus Wi-Fi keeps disconnecting. Please let me know what to do.,IT & Technical Support,Medium
+TKT0436,Good morning. I need help updating my payment details. Thank you for your support.,Fees & Payments,Medium
+TKT0437,Please help. What are the hostel admission procedures? Thank you for your support.,Hostel & Facilities,Low
+TKT0438,Good morning. The bathroom needs urgent cleaning. I would appreciate your assistance.,Hostel & Facilities,Medium
+TKT0439,Hello. What are the hostel visiting hours? Kindly look into this matter.,Hostel & Facilities,Low
+TKT0440,Please help. My fee payment status is still showing pending. Kindly look into this matter.,Fees & Payments,Medium
+TKT0441,Please help. I would like to know the tuition fee structure. I would appreciate your assistance.,Fees & Payments,Low
+TKT0442,Please help. My fee payment status is still showing pending. I would appreciate your assistance.,Fees & Payments,Medium
+TKT0443,Hi support team. My tuition fee payment failed and the deadline is tomorrow. Please let me know what to do.,Fees & Payments,High
+TKT0444,Good morning. I was charged twice for the same semester. Please let me know what to do.,Fees & Payments,High
+TKT0445,Hi support team. Can I get information about hostel room facilities? Kindly look into this matter.,Hostel & Facilities,Low
+TKT0446,Hello. I want information about the refund policy. I would appreciate your assistance.,Fees & Payments,Low
+TKT0447,I need assistance. The student portal displays an unexpected error. Please resolve this issue.,IT & Technical Support,Medium
+TKT0448,Good morning. My tuition fee payment failed and the deadline is tomorrow. I would appreciate your assistance.,Fees & Payments,High
+TKT0449,Please help. I would like to know the hostel fee structure. I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0450,Hello. There is an electrical safety issue in my hostel room. Please let me know what to do.,Hostel & Facilities,High
+TKT0451,Hi support team. I cannot access the exam portal and my exam is tomorrow. Thank you for your support.,Academics,High
+TKT0452,Hello. There is an electrical safety issue in my hostel room. Please resolve this issue.,Hostel & Facilities,High
+TKT0453,I need assistance. My result is incorrect and the correction deadline is today. Kindly look into this matter.,Academics,High
+TKT0454,Hello. My university email account is not working. Kindly look into this matter.,IT & Technical Support,Medium
+TKT0455,Please help. I would like to know the hostel fee structure. Thank you for your support.,Hostel & Facilities,Low
+TKT0456,Hi support team. I need help updating my payment details. Kindly look into this matter.,Fees & Payments,Medium
+TKT0457,Hello. My scholarship payment has not been credited before the deadline. Kindly look into this matter.,Fees & Payments,High
+TKT0458,Hi support team. The campus Wi-Fi keeps disconnecting. Thank you for your support.,IT & Technical Support,Medium
+TKT0459,Please help. Can you explain the available scholarship options? Please let me know what to do.,Fees & Payments,Low
+TKT0460,Hi support team. My scholarship payment has not been credited before the deadline. Thank you for your support.,Fees & Payments,High
+TKT0461,Hello. I cannot access the exam portal and my exam is tomorrow. Kindly look into this matter.,Academics,High
+TKT0462,Please help. The water tap in my room is leaking. Thank you for your support.,Hostel & Facilities,Medium
+TKT0463,I need assistance. What are the hostel visiting hours? Kindly look into this matter.,Hostel & Facilities,Low
+TKT0464,Hello. I want information about the grading system. Please let me know what to do.,Academics,Low
+TKT0465,Hello. The campus Wi-Fi keeps disconnecting. I would appreciate your assistance.,IT & Technical Support,Medium
+TKT0466,I need assistance. The hostel entrance security system is not working. Thank you for your support.,Hostel & Facilities,High
+TKT0467,Please help. My result is incorrect and the correction deadline is today. Please let me know what to do.,Academics,High
+TKT0468,Hello. Where can I find my previous semester fee receipts? I would appreciate your assistance.,Fees & Payments,Low
+TKT0469,Good morning. I cannot log in to the university system before the submission deadline. Please resolve this issue.,IT & Technical Support,High
+TKT0470,Hello. My attendance percentage is not updated. Please resolve this issue.,Academics,Medium
+TKT0471,Hi support team. I want to know how to connect to campus Wi-Fi. Please let me know what to do.,IT & Technical Support,Low
+TKT0472,I need assistance. Can I get information about hostel room facilities? Thank you for your support.,Hostel & Facilities,Low
+TKT0473,I need assistance. I was charged twice for the same semester. Please let me know what to do.,Fees & Payments,High
+TKT0474,Please help. My attendance percentage is not updated. Thank you for your support.,Academics,Medium
+TKT0475,I need assistance. I want to know how to connect to campus Wi-Fi. Please let me know what to do.,IT & Technical Support,Low
+TKT0476,Good morning. What are the hostel admission procedures? Kindly look into this matter.,Hostel & Facilities,Low
+TKT0477,Hi support team. What are the hostel visiting hours? Kindly look into this matter.,Hostel & Facilities,Low
+TKT0478,Hi support team. My university email account is not working. Please resolve this issue.,IT & Technical Support,Medium
+TKT0479,Good morning. I cannot download my fee receipt. Thank you for your support.,Fees & Payments,Medium
+TKT0480,Hello. I cannot log in to the university system before the submission deadline. I would appreciate your assistance.,IT & Technical Support,High
+TKT0481,Please help. The hostel entrance security system is not working. Please resolve this issue.,Hostel & Facilities,High
+TKT0482,I need assistance. I was charged twice for the same semester. Kindly look into this matter.,Fees & Payments,High
+TKT0483,Hello. Can I get information about hostel room facilities? Kindly look into this matter.,Hostel & Facilities,Low
+TKT0484,Hi support team. My examination registration failed before the deadline. I would appreciate your assistance.,Academics,High
+TKT0485,Please help. I want to know how to connect to campus Wi-Fi. Please resolve this issue.,IT & Technical Support,Low
+TKT0486,I need assistance. What are the hostel admission procedures? Kindly look into this matter.,Hostel & Facilities,Low
+TKT0487,Hi support team. I would like to know the tuition fee structure. I would appreciate your assistance.,Fees & Payments,Low
+TKT0488,Hi support team. I cannot download my assignment submission receipt. Kindly look into this matter.,Academics,Medium
+TKT0489,Hi support team. I would like to know the tuition fee structure. Please resolve this issue.,Fees & Payments,Low
+TKT0490,Hello. Can you explain the available scholarship options? Please let me know what to do.,Fees & Payments,Low
+TKT0491,Good morning. The water tap in my room is leaking. Please resolve this issue.,Hostel & Facilities,Medium
+TKT0492,Hello. The water tap in my room is leaking. Kindly look into this matter.,Hostel & Facilities,Medium
+TKT0493,Hi support team. My hostel room fan is not working. Kindly look into this matter.,Hostel & Facilities,Medium
+TKT0494,Hello. I want information about the refund policy. Please let me know what to do.,Fees & Payments,Low
+TKT0495,I need assistance. Can you explain the available scholarship options? Please let me know what to do.,Fees & Payments,Low
+TKT0496,I need assistance. I cannot log in to the university system before the submission deadline. Kindly look into this matter.,IT & Technical Support,High
+TKT0497,Please help. The student portal displays an unexpected error. Please let me know what to do.,IT & Technical Support,Medium
+TKT0498,Hello. My class timetable has conflicting lecture timings. I would appreciate your assistance.,Academics,Medium
+TKT0499,Good morning. I want to know how to connect to campus Wi-Fi. Please resolve this issue.,IT & Technical Support,Low
+TKT0500,Please help. The student portal displays an unexpected error. Thank you for your support.,IT & Technical Support,Medium
+TKT0501,Please help. When will the semester results be announced? I would appreciate your assistance.,Academics,Low
+TKT0502,I need assistance. The bathroom needs urgent cleaning. I would appreciate your assistance.,Hostel & Facilities,Medium
+TKT0503,Good morning. Can I get information about available computer lab software? Please let me know what to do.,IT & Technical Support,Low
+TKT0504,Good morning. My scholarship payment has not been credited before the deadline. Thank you for your support.,Fees & Payments,High
+TKT0505,Hello. I was charged twice for the same semester. Kindly look into this matter.,Fees & Payments,High
+TKT0506,I need assistance. Can I get information about available computer lab software? Thank you for your support.,IT & Technical Support,Low
+TKT0507,Hi support team. My hostel room fan is not working. Please resolve this issue.,Hostel & Facilities,Medium
+TKT0508,Hello. Can I get information about hostel room facilities? I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0509,Hello. My scholarship payment has not been credited before the deadline. Please resolve this issue.,Fees & Payments,High
+TKT0510,I need assistance. Where can I find the examination syllabus? Please let me know what to do.,Academics,Low
+TKT0511,Good morning. What are the hostel admission procedures? Please resolve this issue.,Hostel & Facilities,Low
+TKT0512,Hello. My tuition fee payment failed and the deadline is tomorrow. Thank you for your support.,Fees & Payments,High
+TKT0513,I need assistance. I cannot download my assignment submission receipt. Please let me know what to do.,Academics,Medium
+TKT0514,I need assistance. The campus network is down and our online examination starts shortly. Thank you for your support.,IT & Technical Support,High
+TKT0515,Please help. There is an electrical safety issue in my hostel room. Thank you for your support.,Hostel & Facilities,High
+TKT0516,Hi support team. There is an electrical safety issue in my hostel room. I would appreciate your assistance.,Hostel & Facilities,High
+TKT0517,Hello. The water tap in my room is leaking. Thank you for your support.,Hostel & Facilities,Medium
+TKT0518,Hello. My hostel room fan is not working. Please let me know what to do.,Hostel & Facilities,Medium
+TKT0519,I need assistance. Can I get information about hostel room facilities? Kindly look into this matter.,Hostel & Facilities,Low
+TKT0520,Hello. There is an electrical safety issue in my hostel room. I would appreciate your assistance.,Hostel & Facilities,High
+TKT0521,Good morning. Where can I find the examination syllabus? Kindly look into this matter.,Academics,Low
+TKT0522,Hi support team. Can I get information about available computer lab software? Please resolve this issue.,IT & Technical Support,Low
+TKT0523,Good morning. My examination registration failed before the deadline. Kindly look into this matter.,Academics,High
+TKT0524,Please help. The campus network is down and our online examination starts shortly. Thank you for your support.,IT & Technical Support,High
+TKT0525,Hi support team. How can I change my portal password? Please let me know what to do.,IT & Technical Support,Low
+TKT0526,Hello. I cannot download my assignment submission receipt. Please resolve this issue.,Academics,Medium
+TKT0527,Good morning. Can I get information about hostel room facilities? Kindly look into this matter.,Hostel & Facilities,Low
+TKT0528,I need assistance. Where can I find my previous semester fee receipts? Please resolve this issue.,Fees & Payments,Low
+TKT0529,Hi support team. The bathroom needs urgent cleaning. I would appreciate your assistance.,Hostel & Facilities,Medium
+TKT0530,Hello. How can I change my portal password? I would appreciate your assistance.,IT & Technical Support,Low
+TKT0531,Good morning. The campus Wi-Fi keeps disconnecting. Kindly look into this matter.,IT & Technical Support,Medium
+TKT0532,I need assistance. Can I get information about hostel room facilities? Please let me know what to do.,Hostel & Facilities,Low
+TKT0533,I need assistance. My fee payment status is still showing pending. I would appreciate your assistance.,Fees & Payments,Medium
+TKT0534,Please help. There is an electrical safety issue in my hostel room. I would appreciate your assistance.,Hostel & Facilities,High
+TKT0535,Good morning. My result is incorrect and the correction deadline is today. Please let me know what to do.,Academics,High
+TKT0536,Hello. The hostel entrance security system is not working. Please resolve this issue.,Hostel & Facilities,High
+TKT0537,Good morning. My scholarship payment has not been credited before the deadline. Kindly look into this matter.,Fees & Payments,High
+TKT0538,Hello. Where can I find the examination syllabus? Please let me know what to do.,Academics,Low
+TKT0539,Hello. I cannot download my assignment submission receipt. Kindly look into this matter.,Academics,Medium
+TKT0540,I need assistance. What are the hostel visiting hours? Please let me know what to do.,Hostel & Facilities,Low
+TKT0541,I need assistance. Where can I find instructions for using the student portal? I would appreciate your assistance.,IT & Technical Support,Low
+TKT0542,Hello. My attendance percentage is not updated. Kindly look into this matter.,Academics,Medium
+TKT0543,Hello. My scholarship payment has not been credited before the deadline. Please let me know what to do.,Fees & Payments,High
+TKT0544,Hi support team. The campus Wi-Fi keeps disconnecting. Please let me know what to do.,IT & Technical Support,Medium
+TKT0545,Hello. My class timetable has conflicting lecture timings. Kindly look into this matter.,Academics,Medium
+TKT0546,Hello. I cannot download my fee receipt. Thank you for your support.,Fees & Payments,Medium
+TKT0547,Hello. Where can I find the examination syllabus? Thank you for your support.,Academics,Low
+TKT0548,Hello. I cannot download my fee receipt. Kindly look into this matter.,Fees & Payments,Medium
+TKT0549,Please help. I cannot download my fee receipt. Please resolve this issue.,Fees & Payments,Medium
+TKT0550,Good morning. My hostel room fan is not working. I would appreciate your assistance.,Hostel & Facilities,Medium
+TKT0551,I need assistance. My scholarship payment has not been credited before the deadline. Kindly look into this matter.,Fees & Payments,High
+TKT0552,Please help. When will the semester results be announced? Thank you for your support.,Academics,Low
+TKT0553,Hi support team. I would like to know the tuition fee structure. Kindly look into this matter.,Fees & Payments,Low
+TKT0554,I need assistance. The water tap in my room is leaking. Kindly look into this matter.,Hostel & Facilities,Medium
+TKT0555,Good morning. The hostel entrance security system is not working. Please resolve this issue.,Hostel & Facilities,High
+TKT0556,Please help. How can I change my portal password? Thank you for your support.,IT & Technical Support,Low
+TKT0557,I need assistance. Where can I find the examination syllabus? Thank you for your support.,Academics,Low
+TKT0558,Hello. My result is incorrect and the correction deadline is today. Please resolve this issue.,Academics,High
+TKT0559,I need assistance. I cannot download my fee receipt. Please let me know what to do.,Fees & Payments,Medium
+TKT0560,Hi support team. Can I get information about available computer lab software? I would appreciate your assistance.,IT & Technical Support,Low
+TKT0561,Please help. When will the next semester timetable be published? Please let me know what to do.,Academics,Low
+TKT0562,Good morning. The campus network is down and our online examination starts shortly. Kindly look into this matter.,IT & Technical Support,High
+TKT0563,Good morning. My attendance percentage is not updated. Kindly look into this matter.,Academics,Medium
+TKT0564,Hello. When will the next semester timetable be published? I would appreciate your assistance.,Academics,Low
+TKT0565,Hi support team. Where can I find my previous semester fee receipts? Kindly look into this matter.,Fees & Payments,Low
+TKT0566,Please help. There is an electrical safety issue in my hostel room. Please let me know what to do.,Hostel & Facilities,High
+TKT0567,I need assistance. The campus network is down and our online examination starts shortly. Please let me know what to do.,IT & Technical Support,High
+TKT0568,Hi support team. I want information about the refund policy. Thank you for your support.,Fees & Payments,Low
+TKT0569,I need assistance. I would like to know the hostel fee structure. Please resolve this issue.,Hostel & Facilities,Low
+TKT0570,I need assistance. Can I get information about available computer lab software? Please resolve this issue.,IT & Technical Support,Low
+TKT0571,Good morning. How can I change my portal password? Please let me know what to do.,IT & Technical Support,Low
+TKT0572,I need assistance. Where can I find the examination syllabus? Please resolve this issue.,Academics,Low
+TKT0573,Hi support team. The student portal is completely inaccessible before my exam. I would appreciate your assistance.,IT & Technical Support,High
+TKT0574,Please help. Where can I find instructions for using the student portal? Please let me know what to do.,IT & Technical Support,Low
+TKT0575,I need assistance. My result is incorrect and the correction deadline is today. Please let me know what to do.,Academics,High
+TKT0576,Hello. Can I get information about available computer lab software? Please let me know what to do.,IT & Technical Support,Low
+TKT0577,Good morning. My hostel room fan is not working. Please let me know what to do.,Hostel & Facilities,Medium
+TKT0578,Hello. The water tap in my room is leaking. I would appreciate your assistance.,Hostel & Facilities,Medium
+TKT0579,Hi support team. The campus network is down and our online examination starts shortly. Please let me know what to do.,IT & Technical Support,High
+TKT0580,I need assistance. There is no drinking water in our hostel building. Thank you for your support.,Hostel & Facilities,High
+TKT0581,I need assistance. How can I change my portal password? Thank you for your support.,IT & Technical Support,Low
+TKT0582,I need assistance. My scholarship payment has not been credited before the deadline. Please resolve this issue.,Fees & Payments,High
+TKT0583,Good morning. The campus Wi-Fi keeps disconnecting. Please resolve this issue.,IT & Technical Support,Medium
+TKT0584,Hello. What are the hostel visiting hours? Thank you for your support.,Hostel & Facilities,Low
+TKT0585,I need assistance. The bathroom needs urgent cleaning. Thank you for your support.,Hostel & Facilities,Medium
+TKT0586,I need assistance. The hostel entrance security system is not working. I would appreciate your assistance.,Hostel & Facilities,High
+TKT0587,Hi support team. How can I change my portal password? I would appreciate your assistance.,IT & Technical Support,Low
+TKT0588,Please help. The student portal is completely inaccessible before my exam. Kindly look into this matter.,IT & Technical Support,High
+TKT0589,Hi support team. I want to know how to connect to campus Wi-Fi. Thank you for your support.,IT & Technical Support,Low
+TKT0590,Please help. Where can I find the examination syllabus? Please let me know what to do.,Academics,Low
+TKT0591,Good morning. When will the next semester timetable be published? I would appreciate your assistance.,Academics,Low
+TKT0592,I need assistance. When will the semester results be announced? Please resolve this issue.,Academics,Low
+TKT0593,I need assistance. The hostel entrance security system is not working. Kindly look into this matter.,Hostel & Facilities,High
+TKT0594,Hello. I was charged twice for the same semester. Thank you for your support.,Fees & Payments,High
+TKT0595,Hi support team. I want information about the grading system. Please resolve this issue.,Academics,Low
+TKT0596,Hello. My result is incorrect and the correction deadline is today. I would appreciate your assistance.,Academics,High
+TKT0597,Please help. I cannot log in to the university system before the submission deadline. Thank you for your support.,IT & Technical Support,High
+TKT0598,Please help. What are the hostel visiting hours? Kindly look into this matter.,Hostel & Facilities,Low
+TKT0599,Hi support team. The water tap in my room is leaking. I would appreciate your assistance.,Hostel & Facilities,Medium
+TKT0600,Good morning. The student portal is completely inaccessible before my exam. Please resolve this issue.,IT & Technical Support,High
+TKT0601,Please help. I want information about the grading system. I would appreciate your assistance.,Academics,Low
+TKT0602,Hi support team. My fee payment status is still showing pending. Thank you for your support.,Fees & Payments,Medium
+TKT0603,Hi support team. I cannot log in to the university system before the submission deadline. Thank you for your support.,IT & Technical Support,High
+TKT0604,Good morning. I cannot download my assignment submission receipt. Please let me know what to do.,Academics,Medium
+TKT0605,Hello. I want information about the grading system. Please resolve this issue.,Academics,Low
+TKT0606,Good morning. When will the semester results be announced? Please resolve this issue.,Academics,Low
+TKT0607,I need assistance. My scholarship payment has not been credited before the deadline. I would appreciate your assistance.,Fees & Payments,High
+TKT0608,I need assistance. My fee payment status is still showing pending. Kindly look into this matter.,Fees & Payments,Medium
+TKT0609,Please help. What are the hostel admission procedures? Please let me know what to do.,Hostel & Facilities,Low
+TKT0610,Hi support team. Where can I find the examination syllabus? Please let me know what to do.,Academics,Low
+TKT0611,Please help. What are the hostel admission procedures? Kindly look into this matter.,Hostel & Facilities,Low
+TKT0612,I need assistance. My scholarship payment has not been credited before the deadline. Please let me know what to do.,Fees & Payments,High
+TKT0613,I need assistance. The bathroom needs urgent cleaning. Kindly look into this matter.,Hostel & Facilities,Medium
+TKT0614,Hi support team. The student portal displays an unexpected error. Please let me know what to do.,IT & Technical Support,Medium
+TKT0615,I need assistance. My tuition fee payment failed and the deadline is tomorrow. Please resolve this issue.,Fees & Payments,High
+TKT0616,Good morning. My attendance percentage is not updated. I would appreciate your assistance.,Academics,Medium
+TKT0617,Hello. The student portal displays an unexpected error. I would appreciate your assistance.,IT & Technical Support,Medium
+TKT0618,Good morning. Where can I find my previous semester fee receipts? Kindly look into this matter.,Fees & Payments,Low
+TKT0619,I need assistance. I cannot download my assignment submission receipt. Please resolve this issue.,Academics,Medium
+TKT0620,Hello. What are the hostel admission procedures? Thank you for your support.,Hostel & Facilities,Low
+TKT0621,Good morning. There is an electrical safety issue in my hostel room. Please resolve this issue.,Hostel & Facilities,High
+TKT0622,Hi support team. I was charged twice for the same semester. Please resolve this issue.,Fees & Payments,High
+TKT0623,Hi support team. My fee payment status is still showing pending. Kindly look into this matter.,Fees & Payments,Medium
+TKT0624,Please help. Can you explain the available scholarship options? Thank you for your support.,Fees & Payments,Low
+TKT0625,Please help. There is an electrical safety issue in my hostel room. Please resolve this issue.,Hostel & Facilities,High
+TKT0626,Hello. Where can I find instructions for using the student portal? Thank you for your support.,IT & Technical Support,Low
+TKT0627,Hello. I need help updating my payment details. Please resolve this issue.,Fees & Payments,Medium
+TKT0628,Good morning. I would like to know the hostel fee structure. Thank you for your support.,Hostel & Facilities,Low
+TKT0629,Hi support team. My examination registration failed before the deadline. Thank you for your support.,Academics,High
+TKT0630,Please help. Can I get information about hostel room facilities? Thank you for your support.,Hostel & Facilities,Low
+TKT0631,Hello. The student portal displays an unexpected error. Please let me know what to do.,IT & Technical Support,Medium
+TKT0632,Hello. I would like to know the tuition fee structure. Please let me know what to do.,Fees & Payments,Low
+TKT0633,I need assistance. The bathroom needs urgent cleaning. Please resolve this issue.,Hostel & Facilities,Medium
+TKT0634,Hi support team. Where can I find my previous semester fee receipts? Please resolve this issue.,Fees & Payments,Low
+TKT0635,Please help. I want information about the refund policy. I would appreciate your assistance.,Fees & Payments,Low
+TKT0636,Please help. The student portal displays an unexpected error. I would appreciate your assistance.,IT & Technical Support,Medium
+TKT0637,Please help. I want information about the refund policy. Kindly look into this matter.,Fees & Payments,Low
+TKT0638,I need assistance. The campus network is down and our online examination starts shortly. Kindly look into this matter.,IT & Technical Support,High
+TKT0639,Please help. My hostel room fan is not working. Kindly look into this matter.,Hostel & Facilities,Medium
+TKT0640,Hello. I want information about the refund policy. Kindly look into this matter.,Fees & Payments,Low
+TKT0641,Hi support team. My university email account is not working. Please let me know what to do.,IT & Technical Support,Medium
+TKT0642,Please help. I need help updating my payment details. I would appreciate your assistance.,Fees & Payments,Medium
+TKT0643,Hello. I would like to know the hostel fee structure. Please resolve this issue.,Hostel & Facilities,Low
+TKT0644,Good morning. My attendance percentage is not updated. Please let me know what to do.,Academics,Medium
+TKT0645,I need assistance. My scholarship payment has not been credited before the deadline. Thank you for your support.,Fees & Payments,High
+TKT0646,I need assistance. My tuition fee payment failed and the deadline is tomorrow. Thank you for your support.,Fees & Payments,High
+TKT0647,I need assistance. The student portal displays an unexpected error. Kindly look into this matter.,IT & Technical Support,Medium
+TKT0648,Hi support team. I want information about the refund policy. Please resolve this issue.,Fees & Payments,Low
+TKT0649,Hello. I cannot download my fee receipt. I would appreciate your assistance.,Fees & Payments,Medium
+TKT0650,Good morning. There is no drinking water in our hostel building. Please let me know what to do.,Hostel & Facilities,High
+TKT0651,I need assistance. I need help updating my payment details. Thank you for your support.,Fees & Payments,Medium
+TKT0652,Hi support team. There is an electrical safety issue in my hostel room. Thank you for your support.,Hostel & Facilities,High
+TKT0653,Please help. Can I get information about hostel room facilities? Kindly look into this matter.,Hostel & Facilities,Low
+TKT0654,Hello. The bathroom needs urgent cleaning. Thank you for your support.,Hostel & Facilities,Medium
+TKT0655,Please help. My scholarship payment has not been credited before the deadline. Kindly look into this matter.,Fees & Payments,High
+TKT0656,Please help. There is no drinking water in our hostel building. Please let me know what to do.,Hostel & Facilities,High
+TKT0657,Please help. The campus network is down and our online examination starts shortly. Please let me know what to do.,IT & Technical Support,High
+TKT0658,Please help. My class timetable has conflicting lecture timings. Please resolve this issue.,Academics,Medium
+TKT0659,Hello. How can I change my portal password? Thank you for your support.,IT & Technical Support,Low
+TKT0660,Hi support team. I cannot download my assignment submission receipt. Please let me know what to do.,Academics,Medium
+TKT0661,I need assistance. Where can I find my previous semester fee receipts? Thank you for your support.,Fees & Payments,Low
+TKT0662,I need assistance. I want information about the grading system. Kindly look into this matter.,Academics,Low
+TKT0663,Please help. My hostel room fan is not working. Please resolve this issue.,Hostel & Facilities,Medium
+TKT0664,Good morning. I want information about the refund policy. I would appreciate your assistance.,Fees & Payments,Low
+TKT0665,Hi support team. Where can I find instructions for using the student portal? I would appreciate your assistance.,IT & Technical Support,Low
+TKT0666,Please help. I was charged twice for the same semester. Please resolve this issue.,Fees & Payments,High
+TKT0667,I need assistance. My examination registration failed before the deadline. I would appreciate your assistance.,Academics,High
+TKT0668,Please help. When will the next semester timetable be published? I would appreciate your assistance.,Academics,Low
+TKT0669,Good morning. The campus Wi-Fi keeps disconnecting. I would appreciate your assistance.,IT & Technical Support,Medium
+TKT0670,Good morning. Can I get information about hostel room facilities? Please let me know what to do.,Hostel & Facilities,Low
+TKT0671,Good morning. My fee payment status is still showing pending. Thank you for your support.,Fees & Payments,Medium
+TKT0672,Hi support team. The bathroom needs urgent cleaning. Please let me know what to do.,Hostel & Facilities,Medium
+TKT0673,Hi support team. Can I get information about hostel room facilities? I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0674,Hi support team. What are the hostel admission procedures? Thank you for your support.,Hostel & Facilities,Low
+TKT0675,Hello. The hostel entrance security system is not working. Please let me know what to do.,Hostel & Facilities,High
+TKT0676,Please help. Where can I find the examination syllabus? Thank you for your support.,Academics,Low
+TKT0677,Please help. The campus network is down and our online examination starts shortly. Please resolve this issue.,IT & Technical Support,High
+TKT0678,I need assistance. My class timetable has conflicting lecture timings. Please resolve this issue.,Academics,Medium
+TKT0679,Good morning. I want information about the grading system. Please let me know what to do.,Academics,Low
+TKT0680,Hi support team. My class timetable has conflicting lecture timings. Kindly look into this matter.,Academics,Medium
+TKT0681,Hello. I need help updating my payment details. Thank you for your support.,Fees & Payments,Medium
+TKT0682,Good morning. The campus network is down and our online examination starts shortly. I would appreciate your assistance.,IT & Technical Support,High
+TKT0683,Good morning. My hostel room fan is not working. Please resolve this issue.,Hostel & Facilities,Medium
+TKT0684,I need assistance. There is an electrical safety issue in my hostel room. Kindly look into this matter.,Hostel & Facilities,High
+TKT0685,Hello. My fee payment status is still showing pending. Please resolve this issue.,Fees & Payments,Medium
+TKT0686,Hi support team. The student portal is completely inaccessible before my exam. Please resolve this issue.,IT & Technical Support,High
+TKT0687,Hi support team. My result is incorrect and the correction deadline is today. Thank you for your support.,Academics,High
+TKT0688,Please help. I was charged twice for the same semester. Please let me know what to do.,Fees & Payments,High
+TKT0689,Hi support team. I was charged twice for the same semester. I would appreciate your assistance.,Fees & Payments,High
+TKT0690,I need assistance. I need help updating my payment details. Please resolve this issue.,Fees & Payments,Medium
+TKT0691,Good morning. My fee payment status is still showing pending. I would appreciate your assistance.,Fees & Payments,Medium
+TKT0692,Hi support team. When will the next semester timetable be published? Kindly look into this matter.,Academics,Low
+TKT0693,I need assistance. How can I change my portal password? Please resolve this issue.,IT & Technical Support,Low
+TKT0694,I need assistance. The bathroom needs urgent cleaning. Please let me know what to do.,Hostel & Facilities,Medium
+TKT0695,I need assistance. When will the semester results be announced? Please let me know what to do.,Academics,Low
+TKT0696,Good morning. How can I change my portal password? I would appreciate your assistance.,IT & Technical Support,Low
+TKT0697,Hello. My scholarship payment has not been credited before the deadline. Thank you for your support.,Fees & Payments,High
+TKT0698,Good morning. I would like to know the hostel fee structure. Please let me know what to do.,Hostel & Facilities,Low
+TKT0699,Hello. Where can I find my previous semester fee receipts? Thank you for your support.,Fees & Payments,Low
+TKT0700,Good morning. The water tap in my room is leaking. Thank you for your support.,Hostel & Facilities,Medium
+TKT0701,Hi support team. My attendance percentage is not updated. Please resolve this issue.,Academics,Medium
+TKT0702,I need assistance. The campus network is down and our online examination starts shortly. Please resolve this issue.,IT & Technical Support,High
+TKT0703,I need assistance. The water tap in my room is leaking. Please resolve this issue.,Hostel & Facilities,Medium
+TKT0704,Hello. I was charged twice for the same semester. Please resolve this issue.,Fees & Payments,High
+TKT0705,I need assistance. When will the semester results be announced? I would appreciate your assistance.,Academics,Low
+TKT0706,Hi support team. What are the hostel visiting hours? Please let me know what to do.,Hostel & Facilities,Low
+TKT0707,I need assistance. Where can I find instructions for using the student portal? Kindly look into this matter.,IT & Technical Support,Low
+TKT0708,Please help. My fee payment status is still showing pending. Please let me know what to do.,Fees & Payments,Medium
+TKT0709,Please help. My class timetable has conflicting lecture timings. I would appreciate your assistance.,Academics,Medium
+TKT0710,Please help. The hostel entrance security system is not working. I would appreciate your assistance.,Hostel & Facilities,High
+TKT0711,Please help. What are the hostel visiting hours? Please resolve this issue.,Hostel & Facilities,Low
+TKT0712,Good morning. My university email account is not working. Please resolve this issue.,IT & Technical Support,Medium
+TKT0713,Good morning. I cannot access the exam portal and my exam is tomorrow. Kindly look into this matter.,Academics,High
+TKT0714,I need assistance. What are the hostel visiting hours? I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0715,Hi support team. Where can I find instructions for using the student portal? Thank you for your support.,IT & Technical Support,Low
+TKT0716,Hi support team. My class timetable has conflicting lecture timings. Please let me know what to do.,Academics,Medium
+TKT0717,I need assistance. I want information about the grading system. Please resolve this issue.,Academics,Low
+TKT0718,Hello. I need help updating my payment details. I would appreciate your assistance.,Fees & Payments,Medium
+TKT0719,Please help. I cannot log in to the university system before the submission deadline. I would appreciate your assistance.,IT & Technical Support,High
+TKT0720,Please help. I cannot access the exam portal and my exam is tomorrow. Kindly look into this matter.,Academics,High
+TKT0721,Good morning. My tuition fee payment failed and the deadline is tomorrow. Kindly look into this matter.,Fees & Payments,High
+TKT0722,Please help. When will the next semester timetable be published? Thank you for your support.,Academics,Low
+TKT0723,Hi support team. There is an electrical safety issue in my hostel room. Please resolve this issue.,Hostel & Facilities,High
+TKT0724,Hello. Can I get information about available computer lab software? Kindly look into this matter.,IT & Technical Support,Low
+TKT0725,Please help. The campus network is down and our online examination starts shortly. I would appreciate your assistance.,IT & Technical Support,High
+TKT0726,Good morning. When will the next semester timetable be published? Please let me know what to do.,Academics,Low
+TKT0727,Good morning. The bathroom needs urgent cleaning. Please let me know what to do.,Hostel & Facilities,Medium
+TKT0728,Please help. Where can I find instructions for using the student portal? Kindly look into this matter.,IT & Technical Support,Low
+TKT0729,Please help. Where can I find my previous semester fee receipts? Please resolve this issue.,Fees & Payments,Low
+TKT0730,Good morning. I need help updating my payment details. Please let me know what to do.,Fees & Payments,Medium
+TKT0731,Hi support team. I cannot download my fee receipt. I would appreciate your assistance.,Fees & Payments,Medium
+TKT0732,Good morning. When will the semester results be announced? Please let me know what to do.,Academics,Low
+TKT0733,I need assistance. My fee payment status is still showing pending. Thank you for your support.,Fees & Payments,Medium
+TKT0734,Good morning. What are the hostel admission procedures? Thank you for your support.,Hostel & Facilities,Low
+TKT0735,Hello. Can I get information about available computer lab software? Please resolve this issue.,IT & Technical Support,Low
+TKT0736,Hi support team. When will the semester results be announced? I would appreciate your assistance.,Academics,Low
+TKT0737,Please help. I cannot access the exam portal and my exam is tomorrow. Thank you for your support.,Academics,High
+TKT0738,Good morning. I would like to know the tuition fee structure. Please let me know what to do.,Fees & Payments,Low
+TKT0739,I need assistance. I would like to know the hostel fee structure. Thank you for your support.,Hostel & Facilities,Low
+TKT0740,Please help. The student portal is completely inaccessible before my exam. Thank you for your support.,IT & Technical Support,High
+TKT0741,Hello. What are the hostel admission procedures? Please let me know what to do.,Hostel & Facilities,Low
+TKT0742,I need assistance. I cannot download my assignment submission receipt. Thank you for your support.,Academics,Medium
+TKT0743,Hello. The campus network is down and our online examination starts shortly. Thank you for your support.,IT & Technical Support,High
+TKT0744,Good morning. I need help updating my payment details. Please resolve this issue.,Fees & Payments,Medium
+TKT0745,I need assistance. I want information about the refund policy. Please let me know what to do.,Fees & Payments,Low
+TKT0746,Hi support team. The water tap in my room is leaking. Please resolve this issue.,Hostel & Facilities,Medium
+TKT0747,Hello. I would like to know the hostel fee structure. I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0748,Good morning. My attendance percentage is not updated. Thank you for your support.,Academics,Medium
+TKT0749,Hi support team. There is no drinking water in our hostel building. Please resolve this issue.,Hostel & Facilities,High
+TKT0750,Hello. My hostel room fan is not working. Thank you for your support.,Hostel & Facilities,Medium
+TKT0751,Hello. I need help updating my payment details. Please let me know what to do.,Fees & Payments,Medium
+TKT0752,Hello. Can I get information about available computer lab software? I would appreciate your assistance.,IT & Technical Support,Low
+TKT0753,Hello. I cannot download my assignment submission receipt. Please let me know what to do.,Academics,Medium
+TKT0754,Hi support team. Can I get information about hostel room facilities? Thank you for your support.,Hostel & Facilities,Low
+TKT0755,Hello. I was charged twice for the same semester. Please let me know what to do.,Fees & Payments,High
+TKT0756,Hi support team. I want information about the grading system. Please let me know what to do.,Academics,Low
+TKT0757,Good morning. My result is incorrect and the correction deadline is today. I would appreciate your assistance.,Academics,High
+TKT0758,Hi support team. I was charged twice for the same semester. Thank you for your support.,Fees & Payments,High
+TKT0759,Hello. How can I change my portal password? Kindly look into this matter.,IT & Technical Support,Low
+TKT0760,Hello. The campus Wi-Fi keeps disconnecting. Kindly look into this matter.,IT & Technical Support,Medium
+TKT0761,I need assistance. I cannot download my fee receipt. Please resolve this issue.,Fees & Payments,Medium
+TKT0762,I need assistance. The campus Wi-Fi keeps disconnecting. Kindly look into this matter.,IT & Technical Support,Medium
+TKT0763,Hi support team. I need help updating my payment details. Please resolve this issue.,Fees & Payments,Medium
+TKT0764,Please help. Where can I find instructions for using the student portal? Thank you for your support.,IT & Technical Support,Low
+TKT0765,I need assistance. Can I get information about hostel room facilities? Please resolve this issue.,Hostel & Facilities,Low
+TKT0766,Please help. Can I get information about available computer lab software? Please let me know what to do.,IT & Technical Support,Low
+TKT0767,Please help. Where can I find instructions for using the student portal? I would appreciate your assistance.,IT & Technical Support,Low
+TKT0768,I need assistance. The hostel entrance security system is not working. Please resolve this issue.,Hostel & Facilities,High
+TKT0769,Please help. The campus Wi-Fi keeps disconnecting. Kindly look into this matter.,IT & Technical Support,Medium
+TKT0770,I need assistance. Can you explain the available scholarship options? Kindly look into this matter.,Fees & Payments,Low
+TKT0771,Good morning. How can I change my portal password? Please resolve this issue.,IT & Technical Support,Low
+TKT0772,Hi support team. I want information about the refund policy. Kindly look into this matter.,Fees & Payments,Low
+TKT0773,Please help. I cannot download my assignment submission receipt. Please resolve this issue.,Academics,Medium
+TKT0774,I need assistance. The student portal displays an unexpected error. Please let me know what to do.,IT & Technical Support,Medium
+TKT0775,Hello. Where can I find my previous semester fee receipts? Kindly look into this matter.,Fees & Payments,Low
+TKT0776,I need assistance. My examination registration failed before the deadline. Please resolve this issue.,Academics,High
+TKT0777,Please help. The student portal is completely inaccessible before my exam. I would appreciate your assistance.,IT & Technical Support,High
+TKT0778,Good morning. There is an electrical safety issue in my hostel room. Please let me know what to do.,Hostel & Facilities,High
+TKT0779,Hi support team. The student portal displays an unexpected error. Please resolve this issue.,IT & Technical Support,Medium
+TKT0780,Please help. My scholarship payment has not been credited before the deadline. Please resolve this issue.,Fees & Payments,High
+TKT0781,Hello. What are the hostel visiting hours? I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0782,Hello. I want to know how to connect to campus Wi-Fi. I would appreciate your assistance.,IT & Technical Support,Low
+TKT0783,I need assistance. The water tap in my room is leaking. Thank you for your support.,Hostel & Facilities,Medium
+TKT0784,Hello. My tuition fee payment failed and the deadline is tomorrow. I would appreciate your assistance.,Fees & Payments,High
+TKT0785,Hi support team. My examination registration failed before the deadline. Please let me know what to do.,Academics,High
+TKT0786,Hello. When will the next semester timetable be published? Thank you for your support.,Academics,Low
+TKT0787,Please help. How can I change my portal password? Kindly look into this matter.,IT & Technical Support,Low
+TKT0788,Hi support team. My tuition fee payment failed and the deadline is tomorrow. Thank you for your support.,Fees & Payments,High
+TKT0789,Please help. There is no drinking water in our hostel building. Kindly look into this matter.,Hostel & Facilities,High
+TKT0790,Good morning. I want to know how to connect to campus Wi-Fi. Please let me know what to do.,IT & Technical Support,Low
+TKT0791,I need assistance. My result is incorrect and the correction deadline is today. Please resolve this issue.,Academics,High
+TKT0792,Hello. My university email account is not working. Thank you for your support.,IT & Technical Support,Medium
+TKT0793,Please help. The water tap in my room is leaking. Please let me know what to do.,Hostel & Facilities,Medium
+TKT0794,Hi support team. What are the hostel visiting hours? Please resolve this issue.,Hostel & Facilities,Low
+TKT0795,I need assistance. What are the hostel admission procedures? Please resolve this issue.,Hostel & Facilities,Low
+TKT0796,Hello. Where can I find my previous semester fee receipts? Please resolve this issue.,Fees & Payments,Low
+TKT0797,Good morning. My fee payment status is still showing pending. Please let me know what to do.,Fees & Payments,Medium
+TKT0798,I need assistance. I would like to know the hostel fee structure. Please let me know what to do.,Hostel & Facilities,Low
+TKT0799,Hi support team. My class timetable has conflicting lecture timings. Thank you for your support.,Academics,Medium
+TKT0800,Good morning. I want information about the refund policy. Please resolve this issue.,Fees & Payments,Low
+TKT0801,I need assistance. My result is incorrect and the correction deadline is today. Thank you for your support.,Academics,High
+TKT0802,Hi support team. What are the hostel admission procedures? Please let me know what to do.,Hostel & Facilities,Low
+TKT0803,Good morning. I cannot access the exam portal and my exam is tomorrow. Please let me know what to do.,Academics,High
+TKT0804,Hello. I want to know how to connect to campus Wi-Fi. Please let me know what to do.,IT & Technical Support,Low
+TKT0805,Good morning. Where can I find the examination syllabus? I would appreciate your assistance.,Academics,Low
+TKT0806,Please help. How can I change my portal password? Please let me know what to do.,IT & Technical Support,Low
+TKT0807,Hi support team. I would like to know the hostel fee structure. Please resolve this issue.,Hostel & Facilities,Low
+TKT0808,Hi support team. I would like to know the hostel fee structure. I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0809,I need assistance. What are the hostel visiting hours? Please resolve this issue.,Hostel & Facilities,Low
+TKT0810,Hello. I want information about the grading system. I would appreciate your assistance.,Academics,Low
+TKT0811,I need assistance. I cannot download my fee receipt. I would appreciate your assistance.,Fees & Payments,Medium
+TKT0812,Good morning. I would like to know the tuition fee structure. I would appreciate your assistance.,Fees & Payments,Low
+TKT0813,Good morning. The campus network is down and our online examination starts shortly. Thank you for your support.,IT & Technical Support,High
+TKT0814,Hello. Where can I find instructions for using the student portal? Please resolve this issue.,IT & Technical Support,Low
+TKT0815,Hi support team. What are the hostel admission procedures? Please resolve this issue.,Hostel & Facilities,Low
+TKT0816,Hi support team. When will the semester results be announced? Kindly look into this matter.,Academics,Low
+TKT0817,Good morning. My tuition fee payment failed and the deadline is tomorrow. Please let me know what to do.,Fees & Payments,High
+TKT0818,Hi support team. Where can I find instructions for using the student portal? Kindly look into this matter.,IT & Technical Support,Low
+TKT0819,I need assistance. I cannot access the exam portal and my exam is tomorrow. Please let me know what to do.,Academics,High
+TKT0820,Hi support team. I want information about the grading system. I would appreciate your assistance.,Academics,Low
+TKT0821,Hello. I cannot access the exam portal and my exam is tomorrow. Please let me know what to do.,Academics,High
+TKT0822,Good morning. How can I change my portal password? Thank you for your support.,IT & Technical Support,Low
+TKT0823,I need assistance. I want information about the grading system. Thank you for your support.,Academics,Low
+TKT0824,I need assistance. Where can I find my previous semester fee receipts? Kindly look into this matter.,Fees & Payments,Low
+TKT0825,I need assistance. I need help updating my payment details. Please let me know what to do.,Fees & Payments,Medium
+TKT0826,Please help. My university email account is not working. I would appreciate your assistance.,IT & Technical Support,Medium
+TKT0827,Hello. The student portal is completely inaccessible before my exam. Please resolve this issue.,IT & Technical Support,High
+TKT0828,Please help. Where can I find my previous semester fee receipts? Please let me know what to do.,Fees & Payments,Low
+TKT0829,Good morning. Where can I find instructions for using the student portal? Please let me know what to do.,IT & Technical Support,Low
+TKT0830,Good morning. The campus Wi-Fi keeps disconnecting. Thank you for your support.,IT & Technical Support,Medium
+TKT0831,Good morning. My class timetable has conflicting lecture timings. Kindly look into this matter.,Academics,Medium
+TKT0832,Hello. The student portal displays an unexpected error. Thank you for your support.,IT & Technical Support,Medium
+TKT0833,Good morning. I cannot download my fee receipt. I would appreciate your assistance.,Fees & Payments,Medium
+TKT0834,I need assistance. Can you explain the available scholarship options? I would appreciate your assistance.,Fees & Payments,Low
+TKT0835,Please help. I would like to know the tuition fee structure. Please let me know what to do.,Fees & Payments,Low
+TKT0836,Hi support team. Can you explain the available scholarship options? Please let me know what to do.,Fees & Payments,Low
+TKT0837,Hello. What are the hostel admission procedures? Please resolve this issue.,Hostel & Facilities,Low
+TKT0838,Good morning. Where can I find instructions for using the student portal? Please resolve this issue.,IT & Technical Support,Low
+TKT0839,Hi support team. My university email account is not working. I would appreciate your assistance.,IT & Technical Support,Medium
+TKT0840,Hi support team. When will the next semester timetable be published? Please let me know what to do.,Academics,Low
+TKT0841,Please help. I cannot log in to the university system before the submission deadline. Please let me know what to do.,IT & Technical Support,High
+TKT0842,Hi support team. I cannot access the exam portal and my exam is tomorrow. I would appreciate your assistance.,Academics,High
+TKT0843,Hi support team. I need help updating my payment details. I would appreciate your assistance.,Fees & Payments,Medium
+TKT0844,I need assistance. Where can I find the examination syllabus? I would appreciate your assistance.,Academics,Low
+TKT0845,Good morning. My class timetable has conflicting lecture timings. Please let me know what to do.,Academics,Medium
+TKT0846,Please help. I cannot download my assignment submission receipt. Please let me know what to do.,Academics,Medium
+TKT0847,Hello. My result is incorrect and the correction deadline is today. Kindly look into this matter.,Academics,High
+TKT0848,Hi support team. My scholarship payment has not been credited before the deadline. I would appreciate your assistance.,Fees & Payments,High
+TKT0849,Please help. The hostel entrance security system is not working. Kindly look into this matter.,Hostel & Facilities,High
+TKT0850,Hello. My attendance percentage is not updated. Thank you for your support.,Academics,Medium
+TKT0851,Good morning. I was charged twice for the same semester. I would appreciate your assistance.,Fees & Payments,High
+TKT0852,Good morning. I was charged twice for the same semester. Please resolve this issue.,Fees & Payments,High
+TKT0853,Please help. My result is incorrect and the correction deadline is today. Thank you for your support.,Academics,High
+TKT0854,Hi support team. I want to know how to connect to campus Wi-Fi. Please resolve this issue.,IT & Technical Support,Low
+TKT0855,Good morning. I would like to know the tuition fee structure. Please resolve this issue.,Fees & Payments,Low
+TKT0856,Good morning. I want information about the grading system. Kindly look into this matter.,Academics,Low
+TKT0857,Hello. What are the hostel admission procedures? I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0858,I need assistance. I want to know how to connect to campus Wi-Fi. Thank you for your support.,IT & Technical Support,Low
+TKT0859,Please help. The campus Wi-Fi keeps disconnecting. I would appreciate your assistance.,IT & Technical Support,Medium
+TKT0860,Please help. There is no drinking water in our hostel building. Thank you for your support.,Hostel & Facilities,High
+TKT0861,Please help. My fee payment status is still showing pending. Please resolve this issue.,Fees & Payments,Medium
+TKT0862,Hello. Where can I find the examination syllabus? Kindly look into this matter.,Academics,Low
+TKT0863,Hi support team. I cannot download my fee receipt. Kindly look into this matter.,Fees & Payments,Medium
+TKT0864,Hello. I would like to know the hostel fee structure. Kindly look into this matter.,Hostel & Facilities,Low
+TKT0865,Good morning. Where can I find my previous semester fee receipts? Please let me know what to do.,Fees & Payments,Low
+TKT0866,Please help. My examination registration failed before the deadline. Please let me know what to do.,Academics,High
+TKT0867,Please help. I want to know how to connect to campus Wi-Fi. I would appreciate your assistance.,IT & Technical Support,Low
+TKT0868,I need assistance. The campus Wi-Fi keeps disconnecting. I would appreciate your assistance.,IT & Technical Support,Medium
+TKT0869,Please help. Where can I find my previous semester fee receipts? Thank you for your support.,Fees & Payments,Low
+TKT0870,Good morning. My scholarship payment has not been credited before the deadline. I would appreciate your assistance.,Fees & Payments,High
+TKT0871,I need assistance. The campus Wi-Fi keeps disconnecting. Thank you for your support.,IT & Technical Support,Medium
+TKT0872,I need assistance. I was charged twice for the same semester. I would appreciate your assistance.,Fees & Payments,High
+TKT0873,Hello. The campus network is down and our online examination starts shortly. Please resolve this issue.,IT & Technical Support,High
+TKT0874,I need assistance. When will the semester results be announced? Thank you for your support.,Academics,Low
+TKT0875,Please help. There is no drinking water in our hostel building. I would appreciate your assistance.,Hostel & Facilities,High
+TKT0876,I need assistance. Can I get information about available computer lab software? Please let me know what to do.,IT & Technical Support,Low
+TKT0877,I need assistance. The campus Wi-Fi keeps disconnecting. Please let me know what to do.,IT & Technical Support,Medium
+TKT0878,Hi support team. My result is incorrect and the correction deadline is today. I would appreciate your assistance.,Academics,High
+TKT0879,Good morning. My class timetable has conflicting lecture timings. Please resolve this issue.,Academics,Medium
+TKT0880,Hi support team. I cannot log in to the university system before the submission deadline. Please let me know what to do.,IT & Technical Support,High
+TKT0881,Please help. The bathroom needs urgent cleaning. Please let me know what to do.,Hostel & Facilities,Medium
+TKT0882,Hello. Where can I find instructions for using the student portal? Kindly look into this matter.,IT & Technical Support,Low
+TKT0883,Please help. Can I get information about hostel room facilities? I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0884,I need assistance. My attendance percentage is not updated. Please let me know what to do.,Academics,Medium
+TKT0885,Please help. My hostel room fan is not working. Please let me know what to do.,Hostel & Facilities,Medium
+TKT0886,Please help. I cannot download my fee receipt. Thank you for your support.,Fees & Payments,Medium
+TKT0887,Good morning. How can I change my portal password? Kindly look into this matter.,IT & Technical Support,Low
+TKT0888,I need assistance. When will the next semester timetable be published? Thank you for your support.,Academics,Low
+TKT0889,Hello. I want to know how to connect to campus Wi-Fi. Kindly look into this matter.,IT & Technical Support,Low
+TKT0890,Please help. The campus Wi-Fi keeps disconnecting. Please let me know what to do.,IT & Technical Support,Medium
+TKT0891,Hello. My attendance percentage is not updated. I would appreciate your assistance.,Academics,Medium
+TKT0892,I need assistance. I cannot access the exam portal and my exam is tomorrow. Please resolve this issue.,Academics,High
+TKT0893,Hi support team. The hostel entrance security system is not working. Kindly look into this matter.,Hostel & Facilities,High
+TKT0894,Hello. When will the semester results be announced? Please resolve this issue.,Academics,Low
+TKT0895,Please help. I cannot download my fee receipt. Please let me know what to do.,Fees & Payments,Medium
+TKT0896,Good morning. I would like to know the tuition fee structure. Kindly look into this matter.,Fees & Payments,Low
+TKT0897,Please help. How can I change my portal password? I would appreciate your assistance.,IT & Technical Support,Low
+TKT0898,Hello. The bathroom needs urgent cleaning. Kindly look into this matter.,Hostel & Facilities,Medium
+TKT0899,Please help. When will the next semester timetable be published? Please resolve this issue.,Academics,Low
+TKT0900,Please help. I need help updating my payment details. Please let me know what to do.,Fees & Payments,Medium
+TKT0901,Please help. Can I get information about available computer lab software? Kindly look into this matter.,IT & Technical Support,Low
+TKT0902,Please help. My tuition fee payment failed and the deadline is tomorrow. Kindly look into this matter.,Fees & Payments,High
+TKT0903,Hello. I would like to know the hostel fee structure. Please let me know what to do.,Hostel & Facilities,Low
+TKT0904,Hello. I cannot log in to the university system before the submission deadline. Please resolve this issue.,IT & Technical Support,High
+TKT0905,I need assistance. What are the hostel admission procedures? I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0906,Good morning. I want information about the grading system. Please resolve this issue.,Academics,Low
+TKT0907,Please help. My hostel room fan is not working. I would appreciate your assistance.,Hostel & Facilities,Medium
+TKT0908,Good morning. The bathroom needs urgent cleaning. Please resolve this issue.,Hostel & Facilities,Medium
+TKT0909,Hello. My fee payment status is still showing pending. Thank you for your support.,Fees & Payments,Medium
+TKT0910,Good morning. What are the hostel visiting hours? Thank you for your support.,Hostel & Facilities,Low
+TKT0911,Please help. My attendance percentage is not updated. Please resolve this issue.,Academics,Medium
+TKT0912,Please help. The student portal displays an unexpected error. Kindly look into this matter.,IT & Technical Support,Medium
+TKT0913,I need assistance. The student portal is completely inaccessible before my exam. I would appreciate your assistance.,IT & Technical Support,High
+TKT0914,Please help. I need help updating my payment details. Thank you for your support.,Fees & Payments,Medium
+TKT0915,Good morning. I was charged twice for the same semester. Thank you for your support.,Fees & Payments,High
+TKT0916,Hi support team. The student portal is completely inaccessible before my exam. Thank you for your support.,IT & Technical Support,High
+TKT0917,Please help. I would like to know the tuition fee structure. Thank you for your support.,Fees & Payments,Low
+TKT0918,Hello. How can I change my portal password? Please let me know what to do.,IT & Technical Support,Low
+TKT0919,Hello. Can I get information about hostel room facilities? Thank you for your support.,Hostel & Facilities,Low
+TKT0920,Hi support team. The hostel entrance security system is not working. Please resolve this issue.,Hostel & Facilities,High
+TKT0921,I need assistance. Where can I find instructions for using the student portal? Please resolve this issue.,IT & Technical Support,Low
+TKT0922,Hello. My class timetable has conflicting lecture timings. Please let me know what to do.,Academics,Medium
+TKT0923,Hello. My class timetable has conflicting lecture timings. Thank you for your support.,Academics,Medium
+TKT0924,Please help. The water tap in my room is leaking. Please resolve this issue.,Hostel & Facilities,Medium
+TKT0925,Please help. I would like to know the hostel fee structure. Kindly look into this matter.,Hostel & Facilities,Low
+TKT0926,Good morning. When will the semester results be announced? Kindly look into this matter.,Academics,Low
+TKT0927,Hello. There is an electrical safety issue in my hostel room. Kindly look into this matter.,Hostel & Facilities,High
+TKT0928,Hi support team. My attendance percentage is not updated. Kindly look into this matter.,Academics,Medium
+TKT0929,I need assistance. I was charged twice for the same semester. Please resolve this issue.,Fees & Payments,High
+TKT0930,I need assistance. When will the next semester timetable be published? Please resolve this issue.,Academics,Low
+TKT0931,Hello. There is no drinking water in our hostel building. Kindly look into this matter.,Hostel & Facilities,High
+TKT0932,Hi support team. The bathroom needs urgent cleaning. Please resolve this issue.,Hostel & Facilities,Medium
+TKT0933,Good morning. Where can I find my previous semester fee receipts? I would appreciate your assistance.,Fees & Payments,Low
+TKT0934,Hi support team. I would like to know the hostel fee structure. Thank you for your support.,Hostel & Facilities,Low
+TKT0935,I need assistance. My university email account is not working. Please let me know what to do.,IT & Technical Support,Medium
+TKT0936,Hi support team. Where can I find my previous semester fee receipts? Thank you for your support.,Fees & Payments,Low
+TKT0937,Good morning. I want to know how to connect to campus Wi-Fi. Thank you for your support.,IT & Technical Support,Low
+TKT0938,Good morning. Can you explain the available scholarship options? I would appreciate your assistance.,Fees & Payments,Low
+TKT0939,Please help. The bathroom needs urgent cleaning. Thank you for your support.,Hostel & Facilities,Medium
+TKT0940,Hi support team. My attendance percentage is not updated. I would appreciate your assistance.,Academics,Medium
+TKT0941,Good morning. I want information about the grading system. Thank you for your support.,Academics,Low
+TKT0942,Good morning. My class timetable has conflicting lecture timings. Thank you for your support.,Academics,Medium
+TKT0943,Good morning. The campus network is down and our online examination starts shortly. Please let me know what to do.,IT & Technical Support,High
+TKT0944,Good morning. There is no drinking water in our hostel building. Kindly look into this matter.,Hostel & Facilities,High
+TKT0945,Hello. The campus network is down and our online examination starts shortly. I would appreciate your assistance.,IT & Technical Support,High
+TKT0946,I need assistance. My attendance percentage is not updated. Kindly look into this matter.,Academics,Medium
+TKT0947,Hi support team. I cannot download my assignment submission receipt. Please resolve this issue.,Academics,Medium
+TKT0948,Hello. When will the semester results be announced? Please let me know what to do.,Academics,Low
+TKT0949,Hi support team. The campus network is down and our online examination starts shortly. I would appreciate your assistance.,IT & Technical Support,High
+TKT0950,I need assistance. I want information about the grading system. I would appreciate your assistance.,Academics,Low
+TKT0951,Please help. I would like to know the tuition fee structure. Please resolve this issue.,Fees & Payments,Low
+TKT0952,Hello. The bathroom needs urgent cleaning. Please let me know what to do.,Hostel & Facilities,Medium
+TKT0953,Good morning. The student portal is completely inaccessible before my exam. Please let me know what to do.,IT & Technical Support,High
+TKT0954,I need assistance. Where can I find instructions for using the student portal? Thank you for your support.,IT & Technical Support,Low
+TKT0955,Hi support team. My university email account is not working. Thank you for your support.,IT & Technical Support,Medium
+TKT0956,Hi support team. The student portal displays an unexpected error. Kindly look into this matter.,IT & Technical Support,Medium
+TKT0957,I need assistance. My hostel room fan is not working. Kindly look into this matter.,Hostel & Facilities,Medium
+TKT0958,Hi support team. My result is incorrect and the correction deadline is today. Please resolve this issue.,Academics,High
+TKT0959,Good morning. Can I get information about available computer lab software? I would appreciate your assistance.,IT & Technical Support,Low
+TKT0960,Good morning. My examination registration failed before the deadline. Please resolve this issue.,Academics,High
+TKT0961,Hello. My tuition fee payment failed and the deadline is tomorrow. Please resolve this issue.,Fees & Payments,High
+TKT0962,Hi support team. The water tap in my room is leaking. Kindly look into this matter.,Hostel & Facilities,Medium
+TKT0963,Hello. I cannot access the exam portal and my exam is tomorrow. I would appreciate your assistance.,Academics,High
+TKT0964,Good morning. The student portal is completely inaccessible before my exam. Kindly look into this matter.,IT & Technical Support,High
+TKT0965,Hi support team. The hostel entrance security system is not working. Thank you for your support.,Hostel & Facilities,High
+TKT0966,I need assistance. Can I get information about hostel room facilities? I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0967,I need assistance. My attendance percentage is not updated. Please resolve this issue.,Academics,Medium
+TKT0968,Hi support team. When will the next semester timetable be published? I would appreciate your assistance.,Academics,Low
+TKT0969,Good morning. My hostel room fan is not working. Kindly look into this matter.,Hostel & Facilities,Medium
+TKT0970,Please help. The hostel entrance security system is not working. Please let me know what to do.,Hostel & Facilities,High
+TKT0971,Hello. There is no drinking water in our hostel building. Thank you for your support.,Hostel & Facilities,High
+TKT0972,Good morning. My examination registration failed before the deadline. Thank you for your support.,Academics,High
+TKT0973,Hi support team. My scholarship payment has not been credited before the deadline. Please let me know what to do.,Fees & Payments,High
+TKT0974,Hi support team. The bathroom needs urgent cleaning. Thank you for your support.,Hostel & Facilities,Medium
+TKT0975,Please help. I need help updating my payment details. Please resolve this issue.,Fees & Payments,Medium
+TKT0976,Please help. What are the hostel admission procedures? Please resolve this issue.,Hostel & Facilities,Low
+TKT0977,Please help. There is an electrical safety issue in my hostel room. Kindly look into this matter.,Hostel & Facilities,High
+TKT0978,Hello. The student portal is completely inaccessible before my exam. Kindly look into this matter.,IT & Technical Support,High
+TKT0979,Good morning. The student portal displays an unexpected error. I would appreciate your assistance.,IT & Technical Support,Medium
+TKT0980,I need assistance. What are the hostel visiting hours? Thank you for your support.,Hostel & Facilities,Low
+TKT0981,Please help. Can you explain the available scholarship options? Kindly look into this matter.,Fees & Payments,Low
+TKT0982,Hi support team. My class timetable has conflicting lecture timings. I would appreciate your assistance.,Academics,Medium
+TKT0983,Hi support team. I need help updating my payment details. Thank you for your support.,Fees & Payments,Medium
+TKT0984,I need assistance. The campus network is down and our online examination starts shortly. I would appreciate your assistance.,IT & Technical Support,High
+TKT0985,Hi support team. I want information about the grading system. Kindly look into this matter.,Academics,Low
+TKT0986,Please help. Where can I find my previous semester fee receipts? Kindly look into this matter.,Fees & Payments,Low
+TKT0987,Please help. When will the semester results be announced? Please let me know what to do.,Academics,Low
+TKT0988,Hello. When will the semester results be announced? I would appreciate your assistance.,Academics,Low
+TKT0989,I need assistance. My hostel room fan is not working. Thank you for your support.,Hostel & Facilities,Medium
+TKT0990,Good morning. Where can I find the examination syllabus? Please let me know what to do.,Academics,Low
+TKT0991,Hello. My examination registration failed before the deadline. Please resolve this issue.,Academics,High
+TKT0992,I need assistance. I want to know how to connect to campus Wi-Fi. I would appreciate your assistance.,IT & Technical Support,Low
+TKT0993,Hi support team. The student portal is completely inaccessible before my exam. Please let me know what to do.,IT & Technical Support,High
+TKT0994,Please help. My examination registration failed before the deadline. I would appreciate your assistance.,Academics,High
+TKT0995,Good morning. Can I get information about available computer lab software? Thank you for your support.,IT & Technical Support,Low
+TKT0996,Good morning. Can I get information about hostel room facilities? I would appreciate your assistance.,Hostel & Facilities,Low
+TKT0997,Hello. The student portal is completely inaccessible before my exam. Thank you for your support.,IT & Technical Support,High
+TKT0998,Hello. I would like to know the tuition fee structure. Thank you for your support.,Fees & Payments,Low
+TKT0999,I need assistance. My hostel room fan is not working. I would appreciate your assistance.,Hostel & Facilities,Medium
+TKT1000,Hello. How can I change my portal password? Please resolve this issue.,IT & Technical Support,Low

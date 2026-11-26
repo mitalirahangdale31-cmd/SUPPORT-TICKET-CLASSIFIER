@@ -1,0 +1,35 @@
+ticket_id,	ticket_text,	category,	priority
+EXT0001,	The campus Wi-Fi disconnects every few minutes in the library, even though my laptop shows a strong signal.,	IT & Technical Support	,Medium
+EXT0002,	I changed my student portal password yesterday and now the reset page keeps saying my account cannot be verified.,	IT & Technical Support	,Medium
+EXT0003,	The online attendance page records me as absent after I submit the check-in form.,	IT & Technical Support	,High
+EXT0004,	I cannot open the course registration portal; it displays a server error on both Chrome and Edge.,	IT & Technical Support	,High
+EXT0005,	Could someone tell me how to connect my phone to the university's secure wireless network?,	IT & Technical Support	,Low
+EXT0006,	The PDF timetable downloads from the portal but the file is blank when I open it.,	IT & Technical Support	,Medium
+EXT0007,	My university email inbox has stopped receiving messages since this morning.,	IT & Technical Support	,Medium
+EXT0008,	The lab computer assigned to seat B14 will not start, and our practical examination begins in an hour.,	IT & Technical Support,	High
+EXT0009,	I accidentally enabled two-step verification on an old phone. I need help moving it to my new device.	,IT & Technical Support	,Medium
+EXT0010,	Where can I find instructions for installing the campus VPN on a Windows laptop?,IT & Technical Support,	Low
+EXT0011,	The learning portal signs me out whenever I try to upload an assignment larger than 10 MB.,	IT & Technical Support,	High
+EXT0012,	My profile still displays my previous phone number after I updated it last week.	,IT & Technical Support,	Low
+EXT0013,	,The classroom projector is showing 'no input' although the instructor's laptop is connected.,	IT & Technical Support	,Medium
+EXT0014,	I received a suspicious message asking for my portal password and want to report it.	,IT & Technical Support,	High
+EXT0015,	Can the IT desk help me set up the university email account in Outlook?,	IT & Technical Support,	Low
+EXT0016,	The password reset link says it has expired immediately after it is sent.,	IT & Technical Support,	Medium
+EXT0017,	During the online quiz, the page froze and my answers disappeared before I could submit.,	IT & Technical Support,	High
+EXT0018,	The campus printing station accepts my login but does not show any documents in the print queue.,	IT & Technical Support	,Medium
+EXT0019,	Is there a guide for accessing lecture recordings from outside the campus network?	,IT & Technical Support,	Low
+EXT0020,	The student portal is displaying another student's name on my dashboard. Please investigate this urgently.,	IT & Technical Support,	High
+EXT0021,	My transcript lists the laboratory course twice, and the duplicate is affecting my semester credit total.,	Academics,	Medium
+EXT0022,	I have a clash between the chemistry practical and the mathematics midterm scheduled for Thursday.	,Academics	,High
+EXT0023,	Could you explain the procedure for applying to retake a subject that I failed last semester?,	Academics	,Low
+EXT0024	,The lecturer has not posted the assessment rubric, and our project submission is due tomorrow.	,Academics,	High
+EXT0025,	I submitted a request to change my elective but the department office has not confirmed it.,	Academics	,Medium
+EXT0026,	Please let me know whether attendance from an approved medical absence can be reconsidered.,	Academics,	Medium
+EXT0027,	My internal assessment score is missing from the grade portal even though the instructor returned the marked paper.,	Academics,	Medium
+EXT0028,	I need the official syllabus for the data structures course before choosing my next semester electives.	,Academics	,Low
+EXT0029,	The examination hall printed on my admit card is different from the venue announced by the department.,	Academics,	High
+EXT0030,	Can a student take an additional elective outside their registered department?	,Academics,	Low
+EXT0031,	My final-year project supervisor has changed, but the portal still shows the previous supervisor's name.,	Academics,	Medium
+EXT0032,	I was registered for the wrong tutorial group and the first assessed session is this afternoon.	,Academics,	High
+EXT0033	,Where can I obtain a letter confirming my current year and programme of study?	,Academics,	Low
+EXT0034	,The marks uploaded for my statistics paper do not match the total written on my evaluated answer sheet.,	Academics,	Medium
